@@ -1,0 +1,82 @@
+{
+  "categories": {
+    "images": {
+      "name": "Hình ảnh",
+      "title": "Công cụ hình ảnh",
+      "description": "Chỉnh sửa, chuyển đổi, nén và xử lý hình ảnh ngay trên thiết bị."
+    },
+    "pdf": {
+      "name": "PDF",
+      "title": "Công cụ PDF",
+      "description": "Làm việc với PDF hoàn toàn riêng tư: gộp, tách, sắp xếp, ký tên và chuyển đổi."
+    },
+    "data": {
+      "name": "Dữ liệu",
+      "title": "Công cụ dữ liệu",
+      "description": "Khám phá, làm sạch, vẽ biểu đồ và chuyển đổi CSV, JSON."
+    },
+    "developer": {
+      "name": "Lập trình",
+      "title": "Công cụ lập trình",
+      "description": "Định dạng code, mã hóa, giải mã, tạo dữ liệu mẫu và tra cứu nhanh."
+    },
+    "text": {
+      "name": "Văn bản",
+      "title": "Công cụ văn bản",
+      "description": "Soạn thảo, làm sạch, thống kê từ và biến đổi văn bản."
+    },
+    "design": {
+      "name": "Thiết kế",
+      "title": "Công cụ thiết kế",
+      "description": "Bảng màu, dải chuyển sắc, CSS, SVG và nghệ thuật chữ."
+    },
+    "files": {
+      "name": "Tệp tin",
+      "title": "Công cụ tệp tin",
+      "description": "Kiểm tra, nén giải nén, đổi tên hàng loạt, so sánh và phân tích tệp."
+    },
+    "utilities": {
+      "name": "Tiện ích",
+      "title": "Tiện ích hằng ngày",
+      "description": "Chuyển đổi đơn vị đo lường và các máy tính thông dụng hằng ngày."
+    },
+    "business": {
+      "name": "Kinh doanh",
+      "title": "Công cụ kinh doanh",
+      "description": "Tạo hóa đơn, biên lai, báo giá và tính toán chỉ số tài chính doanh nghiệp."
+    },
+    "social": {
+      "name": "Mạng xã hội",
+      "title": "Công cụ mạng xã hội",
+      "description": "Tạo ảnh bài đăng, định dạng caption, hashtag và kiểm tra giới hạn ký tự."
+    },
+    "security": {
+      "name": "Bảo mật",
+      "title": "Quyền riêng tư & Bảo mật",
+      "description": "Tạo mật khẩu, mã hóa tệp, xóa siêu dữ liệu EXIF và che thông tin nhạy cảm."
+    },
+    "media": {
+      "name": "Nghe nhìn",
+      "title": "Công cụ âm thanh & video",
+      "description": "Phân tích và cắt âm thanh, trích xuất khung hình video, tạo ảnh động GIF."
+    }
+  },
+  "file_kinds": {
+    "image": "Hình ảnh",
+    "svg": "SVG",
+    "pdf": "PDF",
+    "csv": "CSV",
+    "json": "JSON",
+    "zip": "Tệp nén ZIP",
+    "markdown": "Markdown",
+    "text": "Văn bản",
+    "sql": "SQL",
+    "yaml": "YAML",
+    "xml": "XML",
+    "html": "HTML",
+    "font": "Phông chữ",
+    "audio": "Âm thanh",
+    "video": "Video",
+    "unknown": "Tệp"
+  }
+}

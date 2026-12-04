@@ -1,0 +1,28 @@
+{
+  "appName": "khocongcu",
+  "author": "thanhlampro1012",
+  "githubRepo": "https://github.com/thanhlampro1012/kho-cong-cu",
+  "siteOrigin": "https://thanhlampro1012.github.io/kho-cong-cu",
+  "basePath": "/kho-cong-cu",
+  "defaultLocale": "vi",
+  "creditName": "Jellykit",
+  "creditUrl": "https://jellykit.site/",
+  "locales": [
+    { "code": "vi", "prefix": "", "htmlLang": "vi", "ogLocale": "vi_VN", "label": "Tiếng Việt", "short": "VI", "dir": "ltr" },
+    { "code": "en", "prefix": "", "htmlLang": "en", "ogLocale": "en_US", "label": "English", "short": "EN", "dir": "ltr" },
+    { "code": "zh", "prefix": "", "htmlLang": "zh-CN", "ogLocale": "zh_CN", "label": "简体中文", "short": "中文", "dir": "ltr" },
+    { "code": "ja", "prefix": "", "htmlLang": "ja", "ogLocale": "ja_JP", "label": "日本語", "short": "日本語", "dir": "ltr" },
+    { "code": "es", "prefix": "", "htmlLang": "es", "ogLocale": "es_ES", "label": "Español", "short": "ES", "dir": "ltr" },
+    { "code": "fr", "prefix": "", "htmlLang": "fr", "ogLocale": "fr_FR", "label": "Français", "short": "FR", "dir": "ltr" },
+    { "code": "de", "prefix": "", "htmlLang": "de", "ogLocale": "de_DE", "label": "Deutsch", "short": "DE", "dir": "ltr" },
+    { "code": "hi", "prefix": "", "htmlLang": "hi", "ogLocale": "hi_IN", "label": "हिन्दी", "short": "हिन्दी", "dir": "ltr" },
+    { "code": "pt", "prefix": "", "htmlLang": "pt", "ogLocale": "pt_BR", "label": "Português", "short": "PT", "dir": "ltr" },
+    { "code": "ru", "prefix": "", "htmlLang": "ru", "ogLocale": "ru_RU", "label": "Русский", "short": "RU", "dir": "ltr" },
+    { "code": "te", "prefix": "", "htmlLang": "te", "ogLocale": "te_IN", "label": "తెలుగు", "short": "తెలుగు", "dir": "ltr" },
+    { "code": "ta", "prefix": "", "htmlLang": "ta", "ogLocale": "ta_IN", "label": "தமிழ்", "short": "தமிழ்", "dir": "ltr" },
+    { "code": "pl", "prefix": "", "htmlLang": "pl", "ogLocale": "pl_PL", "label": "Polski", "short": "PL", "dir": "ltr" },
+    { "code": "nl", "prefix": "", "htmlLang": "nl", "ogLocale": "nl_NL", "label": "Nederlands", "short": "NL", "dir": "ltr" },
+    { "code": "kn", "prefix": "", "htmlLang": "kn", "ogLocale": "kn_IN", "label": "ಕನ್ನಡ", "short": "ಕನ್ನಡ", "dir": "ltr" },
+    { "code": "ar", "prefix": "", "htmlLang": "ar", "ogLocale": "ar_AR", "label": "العربية", "short": "عربي", "dir": "rtl" }
+  ]
+}

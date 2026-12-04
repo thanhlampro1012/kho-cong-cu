@@ -1,0 +1,2732 @@
+{
+  "photo-editor": {
+    "name": "Chỉnh sửa ảnh",
+    "description": "Cắt, chỉnh màu, áp bộ lọc, ghi chú và ghép lớp ảnh",
+    "action": "Mở trình chỉnh sửa ảnh"
+  },
+  "screenshot-studio": {
+    "name": "Studio ảnh chụp màn hình",
+    "description": "Đóng khung ảnh chụp màn hình với hình nền, đổ bóng và chú thích",
+    "action": "Đóng khung ảnh chụp"
+  },
+  "image-compress": {
+    "name": "Nén ảnh",
+    "description": "Giảm dung lượng ảnh kèm xem trước chất lượng trực tiếp",
+    "action": "Nén"
+  },
+  "image-convert": {
+    "name": "Chuyển đổi định dạng ảnh",
+    "description": "Chuyển đổi qua lại giữa PNG, JPEG, WebP và AVIF",
+    "action": "Đổi định dạng"
+  },
+  "image-resize": {
+    "name": "Đổi kích thước ảnh",
+    "description": "Thay đổi kích thước theo pixel hoặc phần trăm, hỗ trợ khóa tỷ lệ",
+    "action": "Đổi kích thước"
+  },
+  "image-crop": {
+    "name": "Cắt ảnh",
+    "description": "Cắt ảnh theo tỷ lệ khung hình tùy chọn và xuất file",
+    "action": "Cắt ảnh"
+  },
+  "image-rotate": {
+    "name": "Xoay & lật ảnh",
+    "description": "Xoay góc, lật ngược và căn thẳng hình ảnh",
+    "action": "Xoay / lật"
+  },
+  "image-metadata": {
+    "name": "Xem thông tin ảnh (EXIF)",
+    "description": "Kiểm tra dữ liệu EXIF, máy ảnh, tọa độ GPS và kích thước ảnh",
+    "action": "Xem thông tin"
+  },
+  "remove-metadata": {
+    "name": "Xóa thông tin ảnh (EXIF)",
+    "description": "Loại bỏ dữ liệu EXIF và tọa độ GPS mà không giảm chất lượng ảnh",
+    "action": "Xóa thông tin ẩn"
+  },
+  "image-optimizer": {
+    "name": "Tối ưu ảnh cho Web",
+    "description": "Tối ưu hóa ảnh sang chuẩn WebP cho website chỉ với một cú nhấp",
+    "action": null
+  },
+  "batch-images": {
+    "name": "Xử lý ảnh hàng loạt",
+    "description": "Đổi kích thước, chuyển định dạng và nén nhiều ảnh cùng lúc ra file ZIP",
+    "action": "Xử lý hàng loạt"
+  },
+  "batch-resize": {
+    "name": "Đổi kích thước ảnh hàng loạt",
+    "description": "Thay đổi kích thước hàng chục bức ảnh cùng một lúc",
+    "action": null
+  },
+  "batch-convert": {
+    "name": "Chuyển đổi ảnh hàng loạt",
+    "description": "Chuyển đổi nhiều ảnh cùng lúc sang chung một định dạng",
+    "action": null
+  },
+  "batch-compress": {
+    "name": "Nén ảnh hàng loạt",
+    "description": "Nén giảm dung lượng cả thư mục ảnh cùng một lúc",
+    "action": null
+  },
+  "image-redact": {
+    "name": "Làm mờ & che thông tin ảnh",
+    "description": "Che khuôn mặt, tên tuổi và số liệu nhạy cảm trước khi chia sẻ",
+    "action": "Làm mờ / che"
+  },
+  "image-pixelate": {
+    "name": "Làm mờ ô vuông (Pixelate)",
+    "description": "Che vùng chọn trên ảnh bằng hiệu ứng ô vuông pixel",
+    "action": null
+  },
+  "image-split": {
+    "name": "Chia ảnh thành lưới",
+    "description": "Cắt một bức ảnh lớn thành nhiều mảnh nhỏ theo dạng lưới",
+    "action": "Chia thành lưới"
+  },
+  "image-combine": {
+    "name": "Ghép nối ảnh",
+    "description": "Ghép nhiều ảnh cạnh nhau theo chiều ngang hoặc xếp chồng dọc",
+    "action": "Ghép ảnh"
+  },
+  "contact-sheet": {
+    "name": "Tạo bảng danh mục ảnh",
+    "description": "Sắp xếp nhiều ảnh vào một trang lưới kèm chú thích tên file",
+    "action": "Tạo bảng danh mục ảnh"
+  },
+  "color-extractor": {
+    "name": "Trích xuất màu từ ảnh",
+    "description": "Lấy các mã màu chủ đạo xuất hiện trong bức ảnh",
+    "action": "Trích xuất màu"
+  },
+  "image-palette": {
+    "name": "Tạo bảng màu từ ảnh",
+    "description": "Biến bức ảnh thành bảng phối màu kèm mã CSS sẵn sàng sử dụng",
+    "action": null
+  },
+  "image-dimensions": {
+    "name": "Kiểm tra kích thước ảnh",
+    "description": "Xem chiều rộng, chiều cao, tỷ lệ khung hình và độ phân giải megapixel",
+    "action": null
+  },
+  "image-compare": {
+    "name": "So sánh hai ảnh",
+    "description": "So sánh hai bức ảnh bằng thanh trượt hoặc chế độ hiển thị điểm khác biệt",
+    "action": "So sánh"
+  },
+  "image-watermark": {
+    "name": "Đóng dấu ảnh (Watermark)",
+    "description": "Chèn chữ đóng dấu bản quyền lên một hoặc nhiều ảnh cùng lúc",
+    "action": "Thêm watermark"
+  },
+  "images-to-pdf": {
+    "name": "Chuyển ảnh sang PDF",
+    "description": "Gộp nhiều hình ảnh thành một file PDF duy nhất",
+    "action": "Tạo file PDF"
+  },
+  "image-filters": {
+    "name": "Bộ lọc màu ảnh",
+    "description": "Áp dụng các màu phim nghệ thuật như Noir, Ấm áp (Warm) và Mờ lì (Matte)",
+    "action": null
+  },
+  "image-effects": {
+    "name": "Hiệu ứng hình ảnh",
+    "description": "21 hiệu ứng nghệ thuật: hai tông màu, chấm bi, phác thảo chì, chạm nổi, tách viền...",
+    "action": "Thêm hiệu ứng"
+  },
+  "grayscale-image": {
+    "name": "Chuyển ảnh đen trắng",
+    "description": "Chuyển đổi ảnh màu sang thang độ xám (đen trắng)",
+    "action": null
+  },
+  "sepia-filter": {
+    "name": "Bộ lọc màu Sepia cổ điển",
+    "description": "Tạo tông màu nâu ấm hoài cổ cho bức ảnh",
+    "action": null
+  },
+  "invert-image": {
+    "name": "Đảo ngược màu ảnh",
+    "description": "Tạo hiệu ứng âm bản bằng cách đảo ngược toàn bộ màu sắc ảnh",
+    "action": null
+  },
+  "duotone-generator": {
+    "name": "Hiệu ứng hai tông màu (Duotone)",
+    "description": "Ánh xạ vùng tối và vùng sáng của ảnh sang hai màu tùy chọn",
+    "action": null
+  },
+  "posterize-image": {
+    "name": "Hiệu ứng phân tầng màu (Posterize)",
+    "description": "Giảm số lượng sắc độ màu để tạo phong cách tranh áp phích",
+    "action": null
+  },
+  "threshold-image": {
+    "name": "Phân ngưỡng đen trắng",
+    "description": "Chuyển ảnh sang hai màu đen trắng thuần túy với ngưỡng tùy chỉnh",
+    "action": null
+  },
+  "emboss-image": {
+    "name": "Hiệu ứng chạm nổi (Emboss)",
+    "description": "Tạo hiệu ứng bề mặt điêu khắc chạm nổi cho bức ảnh",
+    "action": null
+  },
+  "edge-detection": {
+    "name": "Tách đường viền ảnh",
+    "description": "Dò tìm và làm nổi bật các đường nét viền của ảnh bằng bộ lọc Sobel",
+    "action": null
+  },
+  "photo-to-sketch": {
+    "name": "Chuyển ảnh thành tranh vẽ chì",
+    "description": "Biến ảnh chụp thành bức tranh phác thảo bút chì tự nhiên",
+    "action": null
+  },
+  "halftone-generator": {
+    "name": "Hiệu ứng chấm bi (Halftone)",
+    "description": "Tạo hiệu ứng lưới chấm in ấn mang phong cách truyện tranh",
+    "action": null
+  },
+  "pixel-art-maker": {
+    "name": "Chuyển ảnh sang Pixel Art",
+    "description": "Biến toàn bộ bức ảnh thành phong cách đồ họa điểm ảnh cổ điển",
+    "action": null
+  },
+  "colorize-image": {
+    "name": "Nhuộm màu ảnh",
+    "description": "Phủ một tông màu chủ đạo lên toàn bộ bức ảnh",
+    "action": null
+  },
+  "vignette-effect": {
+    "name": "Làm tối góc ảnh (Vignette)",
+    "description": "Làm mờ tối các viền xung quanh để tập trung điểm nhìn vào chủ thể",
+    "action": null
+  },
+  "film-grain": {
+    "name": "Hiệu ứng hạt phim (Film Grain)",
+    "description": "Thêm độ nhiễu hạt tự nhiên đậm chất máy ảnh phim cổ điển",
+    "action": null
+  },
+  "blur-image": {
+    "name": "Làm mờ ảnh",
+    "description": "Làm mờ nhòe toàn bộ bức ảnh (thích hợp làm hình nền)",
+    "action": null
+  },
+  "sharpen-image": {
+    "name": "Làm nét ảnh",
+    "description": "Tăng độ sắc nét và làm rõ các chi tiết trong ảnh",
+    "action": null
+  },
+  "gamma-correction": {
+    "name": "Chỉnh độ sáng Gamma",
+    "description": "Làm sáng hoặc làm tối vùng tông màu trung gian của ảnh",
+    "action": null
+  },
+  "hue-shift": {
+    "name": "Đổi tông màu (Hue)",
+    "description": "Xoay chuyển toàn bộ màu sắc của ảnh trên vòng tròn màu",
+    "action": null
+  },
+  "solarize-image": {
+    "name": "Hiệu ứng phơi sáng ảo (Solarize)",
+    "description": "Đảo ngược màu một phần tạo tông màu siêu thực độc đáo",
+    "action": null
+  },
+  "image-color-blindness": {
+    "name": "Kiểm tra mù màu cho ảnh",
+    "description": "Xem trước ảnh chụp màn hình hoặc biểu đồ dưới 4 dạng mù màu phổ biến",
+    "action": null
+  },
+  "image-viewer": {
+    "name": "Trình xem ảnh",
+    "description": "Phóng to, kéo di chuyển và duyệt nhanh nhiều ảnh bằng bàn phím",
+    "action": "Xem"
+  },
+  "image-transform": {
+    "name": "Xoay, lật & cắt ảnh hàng loạt",
+    "description": "Xoay, lật, cắt theo tỷ lệ và đóng khung cho một hoặc hàng trăm ảnh",
+    "action": null
+  },
+  "image-flip": {
+    "name": "Lật ảnh đối xứng",
+    "description": "Lật gương bức ảnh theo chiều ngang hoặc chiều dọc",
+    "action": null
+  },
+  "batch-rotate": {
+    "name": "Xoay ảnh hàng loạt",
+    "description": "Xoay góc hoặc lật nhiều bức ảnh cùng một lúc",
+    "action": null
+  },
+  "batch-crop": {
+    "name": "Cắt ảnh theo tỷ lệ hàng loạt",
+    "description": "Cắt đồng loạt nhiều ảnh theo tỷ lệ 1:1, 4:5, 16:9 và các tỷ lệ khác",
+    "action": null
+  },
+  "image-border": {
+    "name": "Thêm viền & khung ảnh",
+    "description": "Tạo đường viền, căn lề, đổ bóng và thêm nền xung quanh bức ảnh",
+    "action": "Thêm khung viền"
+  },
+  "rounded-corners": {
+    "name": "Bo tròn góc ảnh",
+    "description": "Bo tròn bốn góc cho bất kỳ bức ảnh nào (xuất PNG nền trong suốt)",
+    "action": null
+  },
+  "circle-crop": {
+    "name": "Cắt ảnh hình tròn",
+    "description": "Cắt ảnh thành hình tròn, thích hợp làm ảnh đại diện (avatar)",
+    "action": null
+  },
+  "screenshot-stitch-vertical": {
+    "name": "Ghép ảnh chụp màn hình (Dọc)",
+    "description": "Nối nhiều ảnh chụp màn hình thành một bức ảnh dài liên tục",
+    "action": null
+  },
+  "screenshot-stitch-horizontal": {
+    "name": "Ghép ảnh ngang (Cạnh nhau)",
+    "description": "Nối các bức ảnh liên tiếp từ trái sang phải",
+    "action": null
+  },
+  "browser-mockup": {
+    "name": "Khung trình duyệt (Mockup)",
+    "description": "Lồng ảnh chụp màn hình vào khung cửa sổ trình duyệt đẹp mắt",
+    "action": null
+  },
+  "macos-window-frame": {
+    "name": "Khung cửa sổ macOS",
+    "description": "Lồng ảnh chụp màn hình vào cửa sổ macOS với ba nút màu đặc trưng",
+    "action": null
+  },
+  "windows-window-frame": {
+    "name": "Khung cửa sổ Windows",
+    "description": "Lồng ảnh chụp màn hình vào cửa sổ mang thanh tiêu đề chuẩn Windows",
+    "action": null
+  },
+  "phone-mockup": {
+    "name": "Khung điện thoại (Mockup)",
+    "description": "Đặt ảnh chụp màn hình vào bên trong khung điện thoại hiện đại",
+    "action": null
+  },
+  "laptop-mockup": {
+    "name": "Khung laptop (Mockup)",
+    "description": "Hiển thị ảnh chụp màn hình trên mô hình màn hình laptop",
+    "action": null
+  },
+  "jpg-to-png": {
+    "name": "Chuyển JPG sang PNG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng JPG sang PNG",
+    "action": null
+  },
+  "png-to-jpg": {
+    "name": "Chuyển PNG sang JPG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng PNG sang JPG",
+    "action": null
+  },
+  "jpg-to-webp": {
+    "name": "Chuyển JPG sang WebP",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng JPG sang WebP",
+    "action": null
+  },
+  "png-to-webp": {
+    "name": "Chuyển PNG sang WebP",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng PNG sang WebP",
+    "action": null
+  },
+  "webp-to-jpg": {
+    "name": "Chuyển WebP sang JPG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng WebP sang JPG",
+    "action": null
+  },
+  "webp-to-png": {
+    "name": "Chuyển WebP sang PNG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng WebP sang PNG",
+    "action": null
+  },
+  "avif-to-jpg": {
+    "name": "Chuyển AVIF sang JPG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng AVIF sang JPG",
+    "action": null
+  },
+  "avif-to-png": {
+    "name": "Chuyển AVIF sang PNG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng AVIF sang PNG",
+    "action": null
+  },
+  "bmp-to-png": {
+    "name": "Chuyển BMP sang PNG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng BMP sang PNG",
+    "action": null
+  },
+  "gif-to-png": {
+    "name": "Chuyển GIF sang PNG",
+    "description": "Chuyển đổi một hoặc nhiều ảnh từ định dạng GIF sang PNG",
+    "action": null
+  },
+  "gif-maker": {
+    "name": "Tạo ảnh động GIF",
+    "description": "Tạo ảnh động GIF từ một chuỗi các hình ảnh tĩnh",
+    "action": null
+  },
+  "favicon-generator": {
+    "name": "Tạo Favicon",
+    "description": "Tạo bộ favicon.ico, PNG, biểu tượng Apple Touch và PWA từ logo hoặc chữ cái",
+    "action": "Tạo favicon"
+  },
+  "text-favicon": {
+    "name": "Tạo Favicon từ chữ / Emoji",
+    "description": "Tạo nhanh favicon từ chữ cái, tên viết tắt hoặc biểu tượng cảm xúc",
+    "action": null
+  },
+  "image-to-ico": {
+    "name": "Chuyển ảnh sang ICO",
+    "description": "Chuyển đổi ảnh PNG, JPG hoặc SVG sang file .ico đa kích thước",
+    "action": null
+  },
+  "app-icon-generator": {
+    "name": "Tạo Icon ứng dụng",
+    "description": "Xuất đầy đủ mọi kích thước icon ứng dụng chuẩn iOS và Android từ một ảnh gốc",
+    "action": null
+  },
+  "remove-background": {
+    "name": "Tách nền đơn sắc",
+    "description": "Làm trong suốt nền trắng hoặc nền trơn cho logo, ảnh sản phẩm và chữ ký",
+    "action": "Tách nền"
+  },
+  "remove-white-background": {
+    "name": "Xóa nền trắng",
+    "description": "Biến các điểm ảnh màu trắng thành trong suốt, kể cả vùng trắng bên trong chữ",
+    "action": null
+  },
+  "signature-extractor": {
+    "name": "Tách chữ ký viết tay",
+    "description": "Tách chữ ký tay chụp trên giấy thành file PNG nền trong suốt sắc nét",
+    "action": null
+  },
+  "green-screen-remover": {
+    "name": "Tách phông xanh (Chroma Key)",
+    "description": "Xóa phông nền xanh lá hoặc xanh dương kèm tính năng khử ám màu viền",
+    "action": null
+  },
+  "meme-generator": {
+    "name": "Tạo ảnh chế (Meme)",
+    "description": "Chèn chữ phía trên và phía dưới theo phong cách meme cổ điển lên mọi bức ảnh",
+    "action": null
+  },
+  "add-caption": {
+    "name": "Thêm thanh chú thích vào ảnh",
+    "description": "Thêm dải tiêu đề hoặc chú thích gọn gàng ở phía trên hoặc dưới bức ảnh",
+    "action": null
+  },
+  "add-text-to-image": {
+    "name": "Chèn chữ vào ảnh",
+    "description": "Thêm văn bản lên ảnh với tùy chỉnh phông chữ, viền chữ và vị trí linh hoạt",
+    "action": null
+  },
+  "image-to-ascii": {
+    "name": "Chuyển ảnh sang ASCII Art",
+    "description": "Biến hình ảnh thành tranh ký tự văn bản thuần, khối Unicode hoặc HTML có màu",
+    "action": null
+  },
+  "sprite-sheet-generator": {
+    "name": "Tạo Sprite Sheet",
+    "description": "Đóng gói các icon hoặc khung hình động vào một ảnh PNG kèm mã CSS và JSON",
+    "action": null
+  },
+  "placeholder-image": {
+    "name": "Tạo ảnh giữ chỗ (Placeholder)",
+    "description": "Tạo nhanh ảnh mẫu với kích thước bất kỳ ở định dạng PNG, JPG, WebP hoặc SVG",
+    "action": null
+  },
+  "image-to-base64": {
+    "name": "Chuyển ảnh sang Base64",
+    "description": "Mã hóa hình ảnh thành chuỗi Base64 data URI để nhúng trực tiếp vào HTML hoặc CSS",
+    "action": null
+  },
+  "pdf-studio": {
+    "name": "PDF Studio",
+    "description": "Sắp xếp trang, chú thích, ký tên và đóng dấu PDF tất cả trong một nơi",
+    "action": "Mở trong PDF Studio"
+  },
+  "pdf-editor": {
+    "name": "Chỉnh sửa PDF",
+    "description": "Thêm chữ, ảnh, chữ ký, điền biểu mẫu, sắp xếp trang và che thông tin PDF",
+    "action": "Mở trình sửa PDF"
+  },
+  "pdf-viewer": {
+    "name": "Trình đọc PDF",
+    "description": "Đọc file PDF nhanh chóng, riêng tư với tính năng thu phóng và tìm kiếm",
+    "action": "Xem"
+  },
+  "pdf-compress": {
+    "name": "Nén file PDF",
+    "description": "Giảm dung lượng file PDF trực tiếp trên thiết bị",
+    "action": "Nén"
+  },
+  "pdf-merge": {
+    "name": "Gộp file PDF",
+    "description": "Ghép nhiều file PDF thành một tài liệu theo thứ tự tùy chọn",
+    "action": "Gộp file"
+  },
+  "pdf-split": {
+    "name": "Tách trang PDF",
+    "description": "Tách file PDF theo khoảng trang, từng trang lẻ hoặc mỗi N trang",
+    "action": "Tách trang"
+  },
+  "pdf-extract": {
+    "name": "Trích xuất trang PDF",
+    "description": "Chọn các trang bất kỳ và lưu riêng thành một file PDF mới",
+    "action": "Trích xuất trang"
+  },
+  "pdf-delete-pages": {
+    "name": "Xóa trang PDF",
+    "description": "Loại bỏ các trang không cần thiết khỏi tài liệu PDF",
+    "action": "Xóa trang"
+  },
+  "pdf-reorder": {
+    "name": "Sắp xếp lại trang PDF",
+    "description": "Kéo thả để thay đổi thứ tự các trang trong file PDF",
+    "action": "Sắp xếp trang"
+  },
+  "pdf-rotate": {
+    "name": "Xoay trang PDF",
+    "description": "Xoay chiều từng trang riêng lẻ hoặc toàn bộ trang trong file PDF",
+    "action": "Xoay trang"
+  },
+  "pdf-duplicate": {
+    "name": "Nhân bản trang PDF",
+    "description": "Sao chép thêm các trang ngay bên trong tài liệu PDF",
+    "action": null
+  },
+  "pdf-reverse": {
+    "name": "Đảo ngược thứ tự trang PDF",
+    "description": "Đảo ngược thứ tự toàn bộ trang PDF từ cuối lên đầu",
+    "action": null
+  },
+  "pdf-organizer": {
+    "name": "Quản lý trang PDF trực quan",
+    "description": "Xem và tổ chức các trang tài liệu dưới dạng lưới thu nhỏ trực quan",
+    "action": null
+  },
+  "pdf-annotate": {
+    "name": "Chú thích PDF",
+    "description": "Tô sáng, gạch chân, vẽ tay và thêm bình luận lên tài liệu PDF",
+    "action": "Chú thích"
+  },
+  "pdf-sign": {
+    "name": "Ký tên PDF",
+    "description": "Vẽ tay hoặc nhập chữ ký điện tử rồi đặt vào trang PDF",
+    "action": "Ký tên"
+  },
+  "pdf-to-images": {
+    "name": "Chuyển PDF sang ảnh",
+    "description": "Xuất các trang PDF thành hình ảnh PNG hoặc JPEG với độ phân giải DPI tùy chọn",
+    "action": "Chuyển sang ảnh"
+  },
+  "pdf-to-text": {
+    "name": "Trích xuất văn bản từ PDF",
+    "description": "Lấy toàn bộ nội dung chữ từ tất cả các trang của file PDF",
+    "action": "Trích xuất văn bản"
+  },
+  "pdf-inspector": {
+    "name": "Xem & sửa thông tin PDF",
+    "description": "Kiểm tra và chỉnh sửa tiêu đề, tác giả cùng thông tin thuộc tính tài liệu",
+    "action": "Xem thông tin"
+  },
+  "pdf-remove-metadata": {
+    "name": "Xóa thông tin ẩn PDF",
+    "description": "Loại bỏ tên tác giả, phần mềm tạo file và siêu dữ liệu XMP khỏi PDF",
+    "action": "Xóa thông tin ẩn"
+  },
+  "pdf-size-analyzer": {
+    "name": "Phân tích dung lượng PDF",
+    "description": "Kiểm tra nguyên nhân khiến file PDF nặng: hình ảnh, phông chữ hay số trang",
+    "action": null
+  },
+  "pdf-watermark": {
+    "name": "Đóng dấu PDF (Watermark)",
+    "description": "Chèn chữ đóng dấu chéo lên các trang tài liệu PDF",
+    "action": "Thêm watermark"
+  },
+  "pdf-page-numbers": {
+    "name": "Đánh số trang PDF",
+    "description": "Thêm số thứ tự trang với định dạng và vị trí hiển thị tùy chọn",
+    "action": "Đánh số trang"
+  },
+  "pdf-images": {
+    "name": "Trích xuất ảnh trong PDF",
+    "description": "Tách và tải về toàn bộ hình ảnh gốc được nhúng bên trong file PDF",
+    "action": "Trích xuất ảnh"
+  },
+  "pdf-screenshot": {
+    "name": "Chụp vùng trang PDF",
+    "description": "Khoanh vùng bất kỳ trên trang PDF và xuất thành ảnh PNG sắc nét",
+    "action": null
+  },
+  "pdf-delete-blank": {
+    "name": "Xóa trang PDF theo khoảng",
+    "description": "Xóa nhanh các khoảng trang chỉ định như 2-4, 9",
+    "action": null
+  },
+  "pdf-compare": {
+    "name": "So sánh hai file PDF",
+    "description": "Đối chiếu song song, chồng lớp, nhấp nháy và chấm mức độ thay đổi từng trang",
+    "action": "So sánh"
+  },
+  "pdf-redact": {
+    "name": "Che mật nội dung PDF",
+    "description": "Bôi đen xóa vĩnh viễn văn bản nhạy cảm bằng cách tìm kiếm hoặc khoanh vùng",
+    "action": "Che nội dung"
+  },
+  "pdf-header-footer": {
+    "name": "Thêm đầu trang & chân trang PDF",
+    "description": "Chèn tên file, ngày tháng và số trang vào lề trên hoặc lề dưới tài liệu",
+    "action": null
+  },
+  "pdf-add-date": {
+    "name": "Đóng dấu ngày tháng vào PDF",
+    "description": "Chèn ngày hôm nay hoặc ngày bất kỳ lên mọi trang tài liệu PDF",
+    "action": null
+  },
+  "pdf-bates": {
+    "name": "Đánh số hồ sơ pháp lý (Bates)",
+    "description": "Đánh mã số định danh tuần tự cho tài liệu pháp lý như ACME-000001",
+    "action": null
+  },
+  "pdf-flatten": {
+    "name": "Làm phẳng biểu mẫu PDF",
+    "description": "Cố định dữ liệu đã điền trên biểu mẫu thành nội dung tĩnh không thể sửa",
+    "action": "Làm phẳng biểu mẫu"
+  },
+  "pdf-structure": {
+    "name": "Kiểm tra cấu trúc PDF",
+    "description": "Xem chi tiết phiên bản, số trang, phông chữ, tệp đính kèm, hệ màu và chú thích",
+    "action": null
+  },
+  "pdf-page-counter": {
+    "name": "Đếm số trang PDF",
+    "description": "Kiểm tra tổng số trang kèm khổ giấy và chiều xoay của tài liệu",
+    "action": null
+  },
+  "pdf-page-dimensions": {
+    "name": "Kiểm tra khổ trang & chiều PDF",
+    "description": "Xem kích thước chính xác, tên khổ giấy, góc xoay và khung vùng của từng trang",
+    "action": null
+  },
+  "pdf-version": {
+    "name": "Kiểm tra phiên bản PDF",
+    "description": "Xem phiên bản chuẩn PDF, trạng thái mã hóa, thẻ cấu trúc và tối ưu xem web",
+    "action": null
+  },
+  "pdf-fonts": {
+    "name": "Kiểm tra phông chữ trong PDF",
+    "description": "Liệt kê các phông chữ đang dùng, đã nhúng kèm hay bị thay thế trong file PDF",
+    "action": null
+  },
+  "pdf-attachments": {
+    "name": "Trích xuất tệp đính kèm PDF",
+    "description": "Liệt kê và tải xuống các tệp tin được đính kèm bên trong file PDF",
+    "action": null
+  },
+  "pdf-color-space": {
+    "name": "Kiểm tra hệ màu PDF",
+    "description": "Kiểm tra không gian màu của ảnh (RGB, CMYK, xám) và các loại chú thích",
+    "action": null
+  },
+  "text-to-pdf": {
+    "name": "Chuyển văn bản sang PDF",
+    "description": "Biến văn bản thuần túy thành file PDF gọn gàng, phân trang chuẩn",
+    "action": null
+  },
+  "markdown-to-pdf": {
+    "name": "Chuyển Markdown sang PDF",
+    "description": "Xuất tài liệu Markdown thành file PDF trình bày đẹp mắt, hỗ trợ đa ngôn ngữ",
+    "action": null
+  },
+  "docx-to-pdf": {
+    "name": "Chuyển Word sang PDF",
+    "description": "Chuyển đổi tài liệu Word (DOCX) sang PDF giữ nguyên lớp văn bản bôi chọn được",
+    "action": null
+  },
+  "pptx-to-pdf": {
+    "name": "Chuyển PowerPoint sang PDF",
+    "description": "Chuyển bài thuyết trình PowerPoint (PPTX) sang PDF, mỗi slide một trang",
+    "action": null
+  },
+  "html-to-pdf": {
+    "name": "Chuyển HTML sang PDF",
+    "description": "Kết xuất mã HTML an toàn thành file PDF trực tiếp qua trình duyệt",
+    "action": null
+  },
+  "pdf-word-counter": {
+    "name": "Đếm chữ trong PDF",
+    "description": "Thống kê số từ, số ký tự, thời gian đọc và số lượng từ trên từng trang",
+    "action": "Đếm từ"
+  },
+  "pdf-to-html": {
+    "name": "Chuyển PDF sang HTML",
+    "description": "Chuyển đổi nội dung văn bản trong PDF thành mã HTML ngữ nghĩa gọn nhẹ",
+    "action": null
+  },
+  "pdf-presentation": {
+    "name": "Trình chiếu PDF",
+    "description": "Trình chiếu file PDF toàn màn hình như slide, điều khiển bằng bàn phím",
+    "action": "Trình chiếu"
+  },
+  "pdf-to-webp": {
+    "name": "Chuyển PDF sang WebP",
+    "description": "Xuất các trang PDF thành ảnh WebP nhẹ gọn (trên trình duyệt hỗ trợ)",
+    "action": null
+  },
+  "pdf-to-jpg": {
+    "name": "Chuyển PDF sang JPG",
+    "description": "Xuất từng trang tài liệu PDF thành hình ảnh định dạng JPEG",
+    "action": null
+  },
+  "pdf-to-png": {
+    "name": "Chuyển PDF sang PNG",
+    "description": "Xuất từng trang tài liệu PDF thành ảnh PNG sắc nét không nén suy hao",
+    "action": null
+  },
+  "pdf-extract-odd-even": {
+    "name": "Tách trang chẵn hoặc lẻ PDF",
+    "description": "Trích riêng các trang lẻ hoặc trang chẵn (tiện xử lý tài liệu scan hai mặt)",
+    "action": null
+  },
+  "pdf-unlock": {
+    "name": "Mở khóa PDF",
+    "description": "Gỡ bỏ mật khẩu bảo vệ hoặc hạn chế in ấn, sao chép của file PDF",
+    "action": "Gỡ mật khẩu"
+  },
+  "pdf-protect": {
+    "name": "Đặt mật khẩu PDF",
+    "description": "Mã hóa và bảo vệ file PDF bằng mật khẩu chuẩn AES-256",
+    "action": "Đặt mật khẩu"
+  },
+  "pdf-change-password": {
+    "name": "Đổi mật khẩu PDF",
+    "description": "Thay đổi mật khẩu hoặc quyền hạn truy cập của file PDF đang được bảo vệ",
+    "action": null
+  },
+  "pdf-restrict": {
+    "name": "Giới hạn quyền file PDF",
+    "description": "Chặn sao chép, chỉnh sửa hoặc in ấn tài liệu mà không cần đặt mật khẩu mở file",
+    "action": null
+  },
+  "pdf-n-up": {
+    "name": "Ghép nhiều trang PDF vào 1 tờ",
+    "description": "Dàn 2, 4, 6, 9 hoặc 16 trang lên cùng một mặt giấy để tiết kiệm giấy in",
+    "action": "Ghép trang trên 1 tờ"
+  },
+  "pdf-booklet": {
+    "name": "Dàn trang in sách gập (Booklet)",
+    "description": "Sắp xếp thứ tự trang PDF chuẩn xác để in hai mặt và gập thành cuốn sổ nhỏ",
+    "action": null
+  },
+  "pdf-crop": {
+    "name": "Cắt lề trang PDF",
+    "description": "Xén gọn lề trang PDF, hỗ trợ tự động nhận diện khoảng trắng thừa",
+    "action": "Cắt lề trang"
+  },
+  "pdf-resize": {
+    "name": "Đổi khổ giấy PDF",
+    "description": "Chuyển đổi kích thước trang PDF sang chuẩn A4, Letter, A3, A5 hoặc Legal",
+    "action": null
+  },
+  "pdf-margins": {
+    "name": "Thêm lề trắng cho PDF",
+    "description": "Mở rộng khoảng trắng quanh trang PDF để đóng gáy sách hoặc ghi chú tay",
+    "action": null
+  },
+  "pdf-interleave": {
+    "name": "Ghép xen kẽ bản scan 2 mặt",
+    "description": "Trộn xen kẽ hai file PDF mặt trước và mặt sau theo thứ tự chuẩn: trước 1, sau 1...",
+    "action": null
+  },
+  "csv-studio": {
+    "name": "CSV Studio",
+    "description": "Khám phá, thống kê, làm sạch, vẽ biểu đồ và xuất dữ liệu dạng bảng",
+    "action": "Mở trong CSV Studio"
+  },
+  "json-studio": {
+    "name": "JSON Studio",
+    "description": "Định dạng, kiểm tra lỗi, duyệt cây dữ liệu và chuyển đổi JSON",
+    "action": "Mở trong JSON Studio"
+  },
+  "csv-analyzer": {
+    "name": "Phân tích dữ liệu CSV",
+    "description": "Kiểm tra kiểu dữ liệu cột, chỉ số thống kê, phân phối và giá trị ngoại lai",
+    "action": "Phân tích"
+  },
+  "csv-cleaner": {
+    "name": "Làm sạch dữ liệu CSV",
+    "description": "Cắt khoảng trắng, lọc trùng, đổi tên, tách và chuyển đổi cột dữ liệu",
+    "action": "Làm sạch"
+  },
+  "csv-chart": {
+    "name": "Vẽ biểu đồ từ CSV",
+    "description": "Tạo biểu đồ cột, đường, tần suất (histogram), phân tán và biểu đồ tròn",
+    "action": "Vẽ biểu đồ"
+  },
+  "csv-duplicates": {
+    "name": "Tìm & xóa dòng trùng lặp CSV",
+    "description": "Đếm số lượng và loại bỏ các dòng dữ liệu bị trùng lặp hoàn toàn",
+    "action": null
+  },
+  "csv-missing": {
+    "name": "Kiểm tra dữ liệu khuyết thiếu",
+    "description": "Thống kê nhanh số lượng và tỷ lệ ô trống trên từng cột dữ liệu",
+    "action": null
+  },
+  "csv-split-column": {
+    "name": "Tách cột CSV",
+    "description": "Tách một cột dữ liệu thành nhiều cột riêng biệt theo ký tự phân cách",
+    "action": null
+  },
+  "csv-merge-columns": {
+    "name": "Gộp cột CSV",
+    "description": "Nối nhiều cột dữ liệu lại thành một cột chung với ký tự ngăn cách",
+    "action": null
+  },
+  "csv-sort-filter": {
+    "name": "Sắp xếp & lọc dữ liệu CSV",
+    "description": "Sắp xếp theo cột bất kỳ và lọc nhanh các dòng dữ liệu thỏa điều kiện",
+    "action": null
+  },
+  "csv-to-json": {
+    "name": "Chuyển CSV sang JSON",
+    "description": "Chuyển đổi các dòng dữ liệu CSV thành mảng đối tượng JSON",
+    "action": "Chuyển sang JSON"
+  },
+  "json-to-csv": {
+    "name": "Chuyển JSON sang CSV",
+    "description": "Làm phẳng mảng dữ liệu JSON thành bảng tính CSV dễ đọc",
+    "action": "Chuyển sang CSV"
+  },
+  "json-formatter": {
+    "name": "Định dạng JSON",
+    "description": "Làm đẹp (beautify) hoặc thu gọn (minify) mã JSON với mức thụt lề tùy chọn",
+    "action": "Định dạng"
+  },
+  "json-validator": {
+    "name": "Kiểm tra cú pháp JSON",
+    "description": "Phát hiện lỗi cú pháp JSON kèm vị trí dòng và cột chính xác",
+    "action": "Kiểm tra lỗi"
+  },
+  "json-viewer": {
+    "name": "Trình xem cây JSON",
+    "description": "Xem dữ liệu JSON lớn dưới dạng cây phân cấp đóng mở trực quan",
+    "action": null
+  },
+  "json-schema": {
+    "name": "Tạo JSON Schema",
+    "description": "Tự động suy luận và sinh cấu trúc JSON Schema từ dữ liệu mẫu",
+    "action": null
+  },
+  "json-diff": {
+    "name": "So sánh JSON (Diff)",
+    "description": "Đối chiếu sự khác biệt giữa hai tài liệu JSON không phụ thuộc thứ tự khóa",
+    "action": null
+  },
+  "tsv-to-csv": {
+    "name": "Chuyển TSV sang CSV",
+    "description": "Đổi dữ liệu phân cách bằng dấu Tab sang dấu phẩy, xử lý chuẩn dấu ngoặc kép",
+    "action": null
+  },
+  "csv-to-tsv": {
+    "name": "Chuyển CSV sang TSV",
+    "description": "Chuyển đổi dữ liệu phân cách bằng dấu phẩy sang dấu Tab",
+    "action": null
+  },
+  "csv-delimiter-converter": {
+    "name": "Đổi dấu phân cách CSV",
+    "description": "Chuyển đổi linh hoạt giữa dấu phẩy, chấm phẩy, dấu Tab và gạch đứng (|)",
+    "action": null
+  },
+  "csv-validator": {
+    "name": "Kiểm tra lỗi file CSV",
+    "description": "Phát hiện dòng lệch số cột, tiêu đề trùng lặp và lỗi định dạng dữ liệu",
+    "action": "Kiểm tra lỗi"
+  },
+  "csv-formatter": {
+    "name": "Chuẩn hóa định dạng CSV",
+    "description": "Đồng bộ dấu ngoặc kép, cắt khoảng trắng thừa ở các ô và chuẩn hóa ngắt dòng",
+    "action": null
+  },
+  "statistics-calculator": {
+    "name": "Máy tính thống kê",
+    "description": "Tính trung bình, trung vị, yếu vị (mode), độ lệch chuẩn, bách phân vị và ngoại lai",
+    "action": null
+  },
+  "standard-deviation": {
+    "name": "Tính độ lệch chuẩn & phương sai",
+    "description": "Tính nhanh độ lệch chuẩn và phương sai cho cả mẫu lẫn tổng thể",
+    "action": null
+  },
+  "percentile-calculator": {
+    "name": "Tính bách phân vị (Percentile)",
+    "description": "Tính tứ phân vị, khoảng tứ phân vị (IQR) và các mốc P10–P99",
+    "action": null
+  },
+  "regex-tester": {
+    "name": "Kiểm thử biểu thức Regex",
+    "description": "Kiểm tra khớp chuỗi trực tiếp, xem nhóm bắt (capture groups) và thay thế",
+    "action": null
+  },
+  "regex-library": {
+    "name": "Thư viện mẫu Regex",
+    "description": "Tổng hợp các mẫu Regex dựng sẵn cho email, URL, ngày tháng và nhiều định dạng khác",
+    "action": null
+  },
+  "diff-checker": {
+    "name": "So sánh văn bản (Diff)",
+    "description": "Đối chiếu văn bản, dữ liệu JSON hoặc mã nguồn song song hai cột",
+    "action": "So sánh"
+  },
+  "jwt-decoder": {
+    "name": "Giải mã JWT",
+    "description": "Giải mã phần header, payload (claims) và xác thực chữ ký HMAC của JWT",
+    "action": null
+  },
+  "base64": {
+    "name": "Mã hóa Base64",
+    "description": "Chuyển đổi văn bản hoặc tệp tin sang chuỗi Base64 và data URL",
+    "action": "Mã hóa Base64"
+  },
+  "base64-decode": {
+    "name": "Giải mã Base64",
+    "description": "Giải mã chuỗi Base64 ngược về văn bản gốc hoặc tệp tin",
+    "action": null
+  },
+  "url-encoder": {
+    "name": "Mã hóa URL",
+    "description": "Mã hóa phần trăm (percent-encode) cho chuỗi và phân tích tham số truy vấn URL",
+    "action": null
+  },
+  "url-decoder": {
+    "name": "Giải mã URL",
+    "description": "Giải mã các đường dẫn URL và tham số đã được mã hóa phần trăm",
+    "action": null
+  },
+  "html-entities": {
+    "name": "Mã hóa ký tự HTML (Entities)",
+    "description": "Chuyển đổi các ký tự đặc biệt trong văn bản sang dạng thực thể HTML an toàn",
+    "action": null
+  },
+  "html-decode": {
+    "name": "Giải mã HTML",
+    "description": "Giải mã các thực thể HTML (entities) trong văn bản về lại ký tự gốc",
+    "action": null
+  },
+  "hash-generator": {
+    "name": "Tạo mã Hash",
+    "description": "Băm dữ liệu với SHA-1, SHA-256, SHA-384, SHA-512 và HMAC",
+    "action": "Tính mã Hash"
+  },
+  "uuid-generator": {
+    "name": "Tạo mã UUID",
+    "description": "Tạo mã định danh UUID v4 ngẫu nhiên và UUID v7 theo thời gian",
+    "action": null
+  },
+  "nanoid-generator": {
+    "name": "Tạo Nano ID",
+    "description": "Tạo mã ID ngẫu nhiên ngắn gọn, an toàn cho URL với bảng ký tự tùy chỉnh",
+    "action": null
+  },
+  "timestamp-converter": {
+    "name": "Chuyển đổi Timestamp",
+    "description": "Chuyển đổi giữa thời gian Unix, chuẩn ISO 8601 và các múi giờ",
+    "action": null
+  },
+  "unix-timestamp": {
+    "name": "Thời gian Unix (Epoch)",
+    "description": "Xem mốc thời gian Unix hiện tại và chuyển đổi ngày giờ",
+    "action": null
+  },
+  "sql-formatter": {
+    "name": "Định dạng SQL",
+    "description": "Làm đẹp và tô màu cú pháp SQL cho nhiều hệ quản trị cơ sở dữ liệu",
+    "action": "Định dạng SQL"
+  },
+  "sql-minifier": {
+    "name": "Thu gọn SQL",
+    "description": "Nén câu truy vấn SQL về trên một dòng duy nhất",
+    "action": null
+  },
+  "yaml-formatter": {
+    "name": "Định dạng YAML",
+    "description": "Kiểm tra, định dạng chuẩn YAML và chuyển đổi sang JSON",
+    "action": "Định dạng YAML"
+  },
+  "yaml-json": {
+    "name": "YAML ⇄ JSON",
+    "description": "Chuyển đổi hai chiều giữa YAML và JSON",
+    "action": "Chuyển đổi YAML ⇄ JSON"
+  },
+  "xml-formatter": {
+    "name": "Định dạng XML",
+    "description": "Làm đẹp, thu gọn và kiểm tra cú pháp XML",
+    "action": "Định dạng XML"
+  },
+  "xml-validator": {
+    "name": "Kiểm tra cú pháp XML",
+    "description": "Kiểm tra tính hợp lệ và đúng chuẩn cấu trúc của XML",
+    "action": null
+  },
+  "cron-helper": {
+    "name": "Giải thích biểu thức Cron",
+    "description": "Diễn giải lịch chạy Cron và xem trước các lần thực thi tiếp theo",
+    "action": null
+  },
+  "http-status": {
+    "name": "Mã trạng thái HTTP",
+    "description": "Tra cứu đầy đủ mã trạng thái HTTP kèm ý nghĩa và cách dùng",
+    "action": null
+  },
+  "mime-lookup": {
+    "name": "Tra cứu kiểu MIME",
+    "description": "Tìm kiểu MIME theo phần mở rộng tệp hoặc ngược lại",
+    "action": null
+  },
+  "user-agent": {
+    "name": "Phân tích User-Agent",
+    "description": "Trích xuất trình duyệt, nhân, hệ điều hành và thiết bị từ chuỗi UA",
+    "action": null
+  },
+  "browser-info": {
+    "name": "Thông tin trình duyệt",
+    "description": "Xem thông số màn hình, tính năng và khả năng hỗ trợ của trình duyệt",
+    "action": null
+  },
+  "keyboard-tester": {
+    "name": "Kiểm tra bàn phím",
+    "description": "Xem tên phím, mã phím và phím bổ trợ khi nhấn, kèm tổ hợp phím tắt",
+    "action": null
+  },
+  "hex-encoder": {
+    "name": "Mã hóa HEX",
+    "description": "Chuyển văn bản sang chuỗi byte UTF-8 hệ thập lục phân (HEX)",
+    "action": null
+  },
+  "hex-decoder": {
+    "name": "Giải mã HEX",
+    "description": "Chuyển chuỗi byte thập lục phân (HEX) về lại văn bản",
+    "action": null
+  },
+  "binary-converter": {
+    "name": "Văn bản ⇄ Nhị phân",
+    "description": "Chuyển đổi qua lại giữa văn bản và mã nhị phân 8-bit",
+    "action": null
+  },
+  "ascii-converter": {
+    "name": "Văn bản ⇄ Mã ASCII",
+    "description": "Chuyển đổi ký tự sang giá trị byte thập phân ASCII và ngược lại",
+    "action": null
+  },
+  "octal-converter": {
+    "name": "Văn bản ⇄ Bát phân",
+    "description": "Chuyển đổi qua lại giữa ký tự và giá trị byte hệ bát phân",
+    "action": null
+  },
+  "unicode-converter": {
+    "name": "Chuyển đổi chuỗi thoát Unicode",
+    "description": "Chuyển đổi qua lại giữa văn bản, chuỗi thoát \\u và mã điểm Unicode",
+    "action": null
+  },
+  "code-point-converter": {
+    "name": "Văn bản ⇄ Mã điểm Unicode",
+    "description": "Chuyển đổi ký tự sang ký hiệu mã điểm dạng U+0041 và ngược lại",
+    "action": null
+  },
+  "base32-encoder": {
+    "name": "Mã hóa / Giải mã Base32",
+    "description": "Mã hóa và giải mã chuẩn Base32 RFC 4648 (dùng cho khóa bí mật TOTP)",
+    "action": null
+  },
+  "rot13": {
+    "name": "Mã hóa ROT13",
+    "description": "Mật mã xoay vòng 13 chữ cái cổ điển",
+    "action": null
+  },
+  "morse-code": {
+    "name": "Dịch mã Morse",
+    "description": "Chuyển đổi hai chiều giữa văn bản và mã Morse",
+    "action": null
+  },
+  "unicode-inspector": {
+    "name": "Kiểm tra ký tự Unicode",
+    "description": "Xem mã điểm, chuỗi byte UTF-8/16 và phân loại của từng ký tự",
+    "action": null
+  },
+  "json-minifier": {
+    "name": "Thu gọn JSON",
+    "description": "Xóa khoảng trắng dư thừa và xem dung lượng tiết kiệm được",
+    "action": null
+  },
+  "json-sort-keys": {
+    "name": "Sắp xếp khóa JSON",
+    "description": "Sắp xếp tên các khóa theo thứ tự bảng chữ cái ở mọi cấp",
+    "action": null
+  },
+  "json-flatten": {
+    "name": "Làm phẳng JSON",
+    "description": "Chuyển các đối tượng JSON lồng nhau thành khóa đường dẫn dấu chấm",
+    "action": null
+  },
+  "json-unflatten": {
+    "name": "Khôi phục JSON lồng nhau",
+    "description": "Chuyển các khóa đường dẫn dấu chấm về lại cấu trúc JSON lồng nhau",
+    "action": null
+  },
+  "json-escape": {
+    "name": "Escape chuỗi JSON",
+    "description": "Chuyển văn bản thành chuỗi hợp lệ trong JSON (thêm ký tự thoát)",
+    "action": null
+  },
+  "json-unescape": {
+    "name": "Unescape chuỗi JSON",
+    "description": "Giải mã chuỗi văn bản JSON về lại nội dung gốc",
+    "action": null
+  },
+  "json-path": {
+    "name": "Thử nghiệm JSONPath",
+    "description": "Truy vấn dữ liệu JSON bằng cú pháp $.store.book[*].title và bộ lọc",
+    "action": null
+  },
+  "json-to-typescript": {
+    "name": "JSON sang TypeScript",
+    "description": "Tạo các interface TypeScript tự động từ dữ liệu JSON mẫu",
+    "action": null
+  },
+  "url-parser": {
+    "name": "Phân tích cấu trúc URL",
+    "description": "Tách URL thành giao thức, máy chủ, đường dẫn, tham số truy vấn và fragment",
+    "action": null
+  },
+  "url-cleaner": {
+    "name": "Làm sạch liên kết URL",
+    "description": "Xóa tham số theo dõi utm_, fbclid, gclid và mã bám đuôi khỏi đường dẫn",
+    "action": null
+  },
+  "utm-cleaner": {
+    "name": "Xóa tham số UTM",
+    "description": "Loại bỏ các tham số chiến dịch UTM khỏi đường dẫn liên kết",
+    "action": null
+  },
+  "query-string-builder": {
+    "name": "Tạo chuỗi truy vấn URL",
+    "description": "Xây dựng chuỗi tham số ?key=value được mã hóa chuẩn cho URL",
+    "action": null
+  },
+  "query-string-parser": {
+    "name": "Đọc tham số truy vấn URL",
+    "description": "Tách và giải mã toàn bộ tham số truy vấn trong một URL",
+    "action": null
+  },
+  "utm-builder": {
+    "name": "Tạo liên kết UTM",
+    "description": "Tạo URL chiến dịch gắn tham số utm_source, medium và campaign",
+    "action": null
+  },
+  "http-client": {
+    "name": "Trình gửi HTTP Request",
+    "description": "Gửi yêu cầu GET, POST, PUT, PATCH và DELETE trực tiếp từ trình duyệt",
+    "action": null
+  },
+  "curl-converter": {
+    "name": "Chuyển đổi lệnh cURL",
+    "description": "Chuyển lệnh cURL sang mã nguồn fetch, Axios, Python, Go hoặc PHP",
+    "action": null
+  },
+  "curl-generator": {
+    "name": "Tạo lệnh cURL",
+    "description": "Tạo câu lệnh cURL trực quan từ biểu mẫu cấu hình yêu cầu",
+    "action": null
+  },
+  "fetch-generator": {
+    "name": "Tạo code fetch()",
+    "description": "Sinh đoạn mã JavaScript fetch() cho bất kỳ HTTP request nào",
+    "action": null
+  },
+  "axios-generator": {
+    "name": "Tạo code Axios",
+    "description": "Sinh đoạn mã gọi API bằng Axios cho mọi HTTP request",
+    "action": null
+  },
+  "httpie-generator": {
+    "name": "Tạo lệnh HTTPie",
+    "description": "Sinh câu lệnh HTTPie cho bất kỳ HTTP request nào",
+    "action": null
+  },
+  "http-headers-reference": {
+    "name": "Tra cứu HTTP Headers",
+    "description": "Giải thích ý nghĩa của các HTTP request và response header phổ biến",
+    "action": null
+  },
+  "git-commands": {
+    "name": "Sổ tay lệnh Git",
+    "description": "Tra cứu các lệnh Git hằng ngày kèm hướng dẫn hoàn tác nhanh",
+    "action": null
+  },
+  "ascii-table": {
+    "name": "Bảng mã ASCII",
+    "description": "Tra cứu đủ 128 ký tự ASCII ở hệ thập phân, HEX, bát phân và nhị phân",
+    "action": null
+  },
+  "gitignore-generator": {
+    "name": "Tạo tệp .gitignore",
+    "description": "Kết hợp mẫu .gitignore cho Node, Python, Go, Rust, Next.js, IDE và hệ điều hành",
+    "action": null
+  },
+  "conventional-commit": {
+    "name": "Tạo Conventional Commit",
+    "description": "Soạn thông điệp commit chuẩn cấu trúc với type, scope và breaking change",
+    "action": null
+  },
+  "git-branch-name": {
+    "name": "Tạo tên nhánh Git",
+    "description": "Đặt tên branch gọn chuẩn từ mã ticket và mô tả công việc",
+    "action": null
+  },
+  "semver-calculator": {
+    "name": "Tính toán phiên bản SemVer",
+    "description": "Phân tích, so sánh, tăng số phiên bản và kiểm tra dải phiên bản npm",
+    "action": null
+  },
+  "semver-parser": {
+    "name": "Phân tích chuỗi SemVer",
+    "description": "Tách chi tiết các thành phần major, minor, patch, pre-release và build",
+    "action": null
+  },
+  "github-url-parser": {
+    "name": "Phân tích URL GitHub",
+    "description": "Lấy tên chủ sở hữu, repo, nhánh, đường dẫn cùng liên kết raw, clone và ZIP",
+    "action": null
+  },
+  "csv-to-sql": {
+    "name": "CSV sang SQL INSERT",
+    "description": "Tạo câu lệnh INSERT (kèm CREATE TABLE) từ dữ liệu CSV",
+    "action": "Tạo lệnh SQL INSERT"
+  },
+  "json-to-sql": {
+    "name": "JSON sang SQL INSERT",
+    "description": "Tạo câu lệnh INSERT từ mảng các đối tượng JSON",
+    "action": null
+  },
+  "sql-insert-generator": {
+    "name": "Tạo lệnh SQL INSERT",
+    "description": "Sinh lệnh INSERT hàng loạt cho PostgreSQL, MySQL, SQLite và SQL Server",
+    "action": null
+  },
+  "sql-in-clause": {
+    "name": "Tạo mệnh đề SQL IN",
+    "description": "Chuyển danh sách giá trị thành mệnh đề truy vấn IN (…)",
+    "action": null
+  },
+  "mock-data-generator": {
+    "name": "Tạo dữ liệu giả lập",
+    "description": "Sinh dữ liệu mẫu người dùng, đơn hàng... sang JSON, CSV, SQL hoặc TypeScript",
+    "action": null
+  },
+  "mock-json": {
+    "name": "Tạo JSON giả lập",
+    "description": "Sinh các bản ghi JSON mẫu theo cấu trúc schema tùy chọn",
+    "action": null
+  },
+  "mock-csv": {
+    "name": "Tạo CSV giả lập",
+    "description": "Sinh bộ dữ liệu CSV mẫu theo cấu trúc cột tùy chọn",
+    "action": null
+  },
+  "html-formatter": {
+    "name": "Định dạng HTML",
+    "description": "Làm đẹp mã nguồn HTML với thụt lề đồng nhất",
+    "action": "Định dạng HTML"
+  },
+  "html-minifier": {
+    "name": "Thu gọn HTML",
+    "description": "Xóa khoảng trắng thừa và chú thích khỏi mã HTML",
+    "action": null
+  },
+  "css-formatter": {
+    "name": "Định dạng CSS",
+    "description": "Làm đẹp các quy tắc CSS và media query gọn gàng, dễ đọc",
+    "action": null
+  },
+  "css-minifier": {
+    "name": "Thu gọn CSS",
+    "description": "Nén gọn dung lượng CSS, giữ an toàn cho chuỗi ký tự và chú thích",
+    "action": null
+  },
+  "html-playground": {
+    "name": "Chạy thử HTML / CSS / JS",
+    "description": "Viết mã và xem kết quả chạy trực tiếp trong môi trường sandbox an toàn",
+    "action": null
+  },
+  "css-playground": {
+    "name": "Chạy thử CSS",
+    "description": "Thử nghiệm các thuộc tính CSS trực tiếp trên cấu trúc HTML mẫu",
+    "action": null
+  },
+  "javascript-playground": {
+    "name": "Chạy thử JavaScript",
+    "description": "Thực thi mã JavaScript kèm bảng console, cô lập kết nối mạng",
+    "action": null
+  },
+  "regex-escape": {
+    "name": "Escape ký tự Regex",
+    "description": "Thêm dấu thoát cho ký tự đặc biệt để khớp chính xác văn bản gốc",
+    "action": null
+  },
+  "regex-splitter": {
+    "name": "Tách chuỗi bằng Regex",
+    "description": "Chia nhỏ văn bản dựa trên biểu thức chính quy (Regex)",
+    "action": null
+  },
+  "regex-match-extractor": {
+    "name": "Trích xuất kết quả Regex",
+    "description": "Lọc mọi kết quả khớp hoặc nhóm bắt (capture group) thành danh sách",
+    "action": null
+  },
+  "jwt-generator": {
+    "name": "Tạo & Ký mã JWT",
+    "description": "Tạo và ký mã JWT bằng HS256, RS256, PS256, ES256 hoặc EdDSA",
+    "action": null
+  },
+  "subnet-calculator": {
+    "name": "Tính toán Subnet / CIDR",
+    "description": "Tính địa chỉ mạng, broadcast, dải host và mặt nạ mạng cho mọi IPv4 CIDR",
+    "action": null
+  },
+  "cidr-splitter": {
+    "name": "Chia nhỏ mạng con (Subnet)",
+    "description": "Chia một dải mạng lớn thành các mạng con nhỏ đều nhau",
+    "action": null
+  },
+  "ip-range-to-cidr": {
+    "name": "Dải IP sang CIDR",
+    "description": "Tìm tập hợp khối CIDR tối giản bao phủ trọn một dải địa chỉ IP",
+    "action": null
+  },
+  "ipv6-calculator": {
+    "name": "Tính toán địa chỉ IPv6",
+    "description": "Rút gọn, mở rộng và phân tích địa chỉ cùng tiền tố mạng IPv6",
+    "action": null
+  },
+  "ip-converter": {
+    "name": "Chuyển đổi địa chỉ IP",
+    "description": "Biểu diễn IPv4 dưới dạng số nguyên, HEX, nhị phân và IPv6 ánh xạ",
+    "action": null
+  },
+  "chmod-calculator": {
+    "name": "Tính quyền Chmod",
+    "description": "Tính quyền phân quyền Unix qua ô chọn, số bát phân, ký hiệu và umask",
+    "action": null
+  },
+  "code-to-image": {
+    "name": "Tạo ảnh chụp đoạn code",
+    "description": "Xuất ảnh code tô màu cú pháp đẹp mắt cho bài đăng và slide thuyết trình",
+    "action": null
+  },
+  "markdown-editor": {
+    "name": "Trình soạn thảo Markdown",
+    "description": "Viết Markdown kèm khung xem trước trực tiếp, an toàn",
+    "action": "Mở bằng Trình soạn Markdown"
+  },
+  "markdown-preview": {
+    "name": "Xem trước Markdown",
+    "description": "Hiển thị tài liệu Markdown toàn chiều rộng dễ theo dõi",
+    "action": null
+  },
+  "text-cleaner": {
+    "name": "Làm sạch văn bản",
+    "description": "Cắt khoảng trắng thừa, lọc trùng, sắp xếp và dọn gọn văn bản lộn xộn",
+    "action": "Làm sạch văn bản"
+  },
+  "text-analyzer": {
+    "name": "Phân tích văn bản",
+    "description": "Thống kê số từ, câu, đoạn văn và thời gian đọc ước tính",
+    "action": "Đếm từ"
+  },
+  "word-counter": {
+    "name": "Đếm từ & ký tự",
+    "description": "Đếm số từ tức thì ngay khi bạn gõ hoặc dán nội dung",
+    "action": null
+  },
+  "character-counter": {
+    "name": "Đếm ký tự",
+    "description": "Đếm ký tự có tính và không tính dấu cách, kèm dung lượng byte",
+    "action": null
+  },
+  "reading-time": {
+    "name": "Ước tính thời gian đọc",
+    "description": "Tính nhanh thời gian đọc thầm và thời gian thuyết trình văn bản",
+    "action": null
+  },
+  "remove-duplicate-lines": {
+    "name": "Xóa dòng trùng lặp",
+    "description": "Giữ lại dòng đầu tiên và loại bỏ mọi dòng bị lặp lại phía sau",
+    "action": null
+  },
+  "sort-lines": {
+    "name": "Sắp xếp dòng",
+    "description": "Sắp xếp các dòng theo bảng chữ cái, thứ tự tự nhiên hoặc độ dài",
+    "action": null
+  },
+  "reverse-lines": {
+    "name": "Đảo ngược thứ tự dòng",
+    "description": "Lật ngược thứ tự các dòng văn bản từ dưới lên trên",
+    "action": null
+  },
+  "remove-empty-lines": {
+    "name": "Xóa dòng trống",
+    "description": "Loại bỏ toàn bộ các dòng trắng trong văn bản",
+    "action": null
+  },
+  "extract-urls": {
+    "name": "Trích xuất URL",
+    "description": "Lọc toàn bộ đường dẫn liên kết ra khỏi đoạn văn bản",
+    "action": null
+  },
+  "extract-emails": {
+    "name": "Trích xuất Email",
+    "description": "Tìm và lọc mọi địa chỉ email có trong văn bản",
+    "action": null
+  },
+  "extract-hashtags": {
+    "name": "Trích xuất Hashtag",
+    "description": "Thu thập tất cả thẻ #hashtag từ bài đăng",
+    "action": null
+  },
+  "extract-mentions": {
+    "name": "Trích xuất @mention",
+    "description": "Thu thập tất cả lượt gắn thẻ @mention từ bài đăng",
+    "action": null
+  },
+  "case-converter": {
+    "name": "Đổi kiểu chữ hoa/thường",
+    "description": "Chuyển đổi CHỮ HOA, chữ thường, Viết Hoa Đầu Từ, đầu câu và kiểu tên biến",
+    "action": "Đổi kiểu chữ"
+  },
+  "camel-case": {
+    "name": "Chuyển sang camelCase",
+    "description": "Đổi chuỗi văn bản sang kiểu đặt tên camelCase",
+    "action": null
+  },
+  "pascal-case": {
+    "name": "Chuyển sang PascalCase",
+    "description": "Đổi chuỗi văn bản sang kiểu đặt tên PascalCase",
+    "action": null
+  },
+  "snake-case": {
+    "name": "Chuyển sang snake_case",
+    "description": "Đổi chuỗi văn bản sang kiểu đặt tên snake_case",
+    "action": null
+  },
+  "kebab-case": {
+    "name": "Chuyển sang kebab-case",
+    "description": "Đổi chuỗi văn bản sang kiểu đặt tên kebab-case",
+    "action": null
+  },
+  "slug-generator": {
+    "name": "Tạo đường dẫn tĩnh (Slug)",
+    "description": "Chuyển tiêu đề thành chuỗi đường dẫn URL không dấu sạch đẹp",
+    "action": null
+  },
+  "lorem-ipsum": {
+    "name": "Văn bản mẫu Lorem Ipsum",
+    "description": "Tạo đoạn văn, câu hoặc từ giả lập dùng để dàn trang",
+    "action": null
+  },
+  "text-diff": {
+    "name": "So sánh văn bản",
+    "description": "Đối chiếu và làm nổi bật điểm khác nhau giữa hai bản văn bản",
+    "action": null
+  },
+  "find-replace": {
+    "name": "Tìm & Thay thế",
+    "description": "Tìm và thay thế văn bản bằng từ khóa thường hoặc biểu thức Regex",
+    "action": null
+  },
+  "line-numbers": {
+    "name": "Đánh số dòng",
+    "description": "Thêm hoặc xóa số thứ tự ở đầu mỗi dòng",
+    "action": null
+  },
+  "whitespace-visualizer": {
+    "name": "Hiển thị khoảng trắng & ký tự ẩn",
+    "description": "Làm lộ diện dấu tab, khoảng trắng không ngắt (NBSP) và ký tự vô hình",
+    "action": null
+  },
+  "markdown-to-html": {
+    "name": "Markdown sang HTML",
+    "description": "Chuyển đổi Markdown sang mã HTML sạch và an toàn",
+    "action": "Chuyển sang HTML"
+  },
+  "html-to-markdown": {
+    "name": "HTML sang Markdown",
+    "description": "Làm sạch mã HTML và chuyển đổi sang định dạng Markdown",
+    "action": "Chuyển sang Markdown"
+  },
+  "markdown-toc": {
+    "name": "Tạo mục lục Markdown",
+    "description": "Tạo bảng mục lục kèm liên kết neo chuẩn GitHub",
+    "action": null
+  },
+  "markdown-link-extractor": {
+    "name": "Trích xuất liên kết Markdown",
+    "description": "Liệt kê mọi liên kết, hình ảnh và tham chiếu trong tệp Markdown",
+    "action": null
+  },
+  "markdown-formatter": {
+    "name": "Định dạng Markdown",
+    "description": "Chuẩn hóa tiêu đề, danh sách đầu dòng và khoảng cách đồng nhất",
+    "action": null
+  },
+  "duplicate-word-finder": {
+    "name": "Tìm từ bị lặp",
+    "description": "Phát hiện từ dùng quá nhiều lần và lỗi gõ lặp từ liên tiếp",
+    "action": null
+  },
+  "repeated-phrase-finder": {
+    "name": "Tìm cụm từ lặp lại",
+    "description": "Liệt kê các cụm từ được lặp lại nhiều hơn một lần",
+    "action": null
+  },
+  "shuffle-lines": {
+    "name": "Xáo trộn dòng",
+    "description": "Đảo ngẫu nhiên thứ tự các dòng văn bản",
+    "action": null
+  },
+  "trim-whitespace": {
+    "name": "Cắt khoảng trắng đầu/cuối dòng",
+    "description": "Xóa khoảng trắng dư ở đầu và cuối mỗi dòng",
+    "action": null
+  },
+  "remove-extra-spaces": {
+    "name": "Xóa dấu cách thừa",
+    "description": "Gộp nhiều khoảng trắng liên tiếp thành một dấu cách duy nhất",
+    "action": null
+  },
+  "strip-html-tags": {
+    "name": "Loại bỏ thẻ HTML",
+    "description": "Trích xuất văn bản thuần túy từ mã nguồn HTML",
+    "action": null
+  },
+  "smart-quotes": {
+    "name": "Đổi dấu nháy cong sang thẳng",
+    "description": "Thay thế dấu ngoặc kép và dấu nháy đơn cong thành dấu thẳng tiêu chuẩn",
+    "action": null
+  },
+  "extract-numbers": {
+    "name": "Trích xuất số",
+    "description": "Tách lấy mọi con số xuất hiện trong văn bản",
+    "action": null
+  },
+  "extract-phone-numbers": {
+    "name": "Trích xuất số điện thoại",
+    "description": "Tìm và lọc các số điện thoại có trong văn bản",
+    "action": null
+  },
+  "constant-case": {
+    "name": "Chuyển sang CONSTANT_CASE",
+    "description": "Đổi chuỗi văn bản sang kiểu hằng số CONSTANT_CASE",
+    "action": null
+  },
+  "dot-case": {
+    "name": "Chuyển sang dot.case",
+    "description": "Đổi chuỗi văn bản sang kiểu ngăn cách dấu chấm dot.case",
+    "action": null
+  },
+  "path-case": {
+    "name": "Chuyển sang path/case",
+    "description": "Đổi chuỗi văn bản sang kiểu đường dẫn path/case",
+    "action": null
+  },
+  "lowercase": {
+    "name": "Đổi sang chữ thường",
+    "description": "Chuyển toàn bộ văn bản về chữ viết thường",
+    "action": null
+  },
+  "uppercase": {
+    "name": "Đổi sang CHỮ IN HOA",
+    "description": "Chuyển toàn bộ văn bản sang CHỮ IN HOA",
+    "action": null
+  },
+  "title-case": {
+    "name": "Viết Hoa Đầu Từ",
+    "description": "Chuyển văn bản sang dạng viết hoa chữ cái đầu mỗi từ",
+    "action": null
+  },
+  "sentence-case": {
+    "name": "Viết hoa đầu câu",
+    "description": "Chuyển văn bản sang dạng viết hoa chữ cái đầu mỗi câu",
+    "action": null
+  },
+  "sentence-counter": {
+    "name": "Đếm câu",
+    "description": "Thống kê số câu, độ dài câu trung bình và chỉ số dễ đọc",
+    "action": null
+  },
+  "paragraph-counter": {
+    "name": "Đếm đoạn văn",
+    "description": "Đếm tổng số đoạn văn và số từ trong từng đoạn",
+    "action": null
+  },
+  "line-counter": {
+    "name": "Đếm dòng",
+    "description": "Thống kê tổng số dòng, dòng trống và dòng dài nhất",
+    "action": null
+  },
+  "markdown-diff": {
+    "name": "So sánh Markdown",
+    "description": "Đối chiếu hai tài liệu Markdown chi tiết từng dòng",
+    "action": null
+  },
+  "fancy-text-generator": {
+    "name": "Tạo chữ kiểu Unicode",
+    "description": "30 kiểu chữ Unicode: in đậm, viết tay, bong bóng, lật ngược... dán được mọi nơi",
+    "action": null
+  },
+  "bold-text-generator": {
+    "name": "Tạo chữ in đậm Unicode",
+    "description": "Chữ 𝐁𝐨𝐥𝐝 Unicode nổi bật cho bài đăng và tiểu sử mạng xã hội",
+    "action": null
+  },
+  "italic-text-generator": {
+    "name": "Tạo chữ in nghiêng Unicode",
+    "description": "Chữ 𝘐𝘵𝘢𝘭𝘪𝘤 Unicode sao chép và dán được ở mọi nền tảng",
+    "action": null
+  },
+  "cursive-text-generator": {
+    "name": "Tạo chữ viết tay Unicode",
+    "description": "Chuyển văn bản sang kiểu chữ 𝒮𝒸𝓇𝒾𝓅𝓉 viết tay mềm mại",
+    "action": null
+  },
+  "strikethrough-text": {
+    "name": "Tạo chữ gạch ngang",
+    "description": "Tạo hiệu ứng chữ g̶ạ̶c̶h̶ ̶n̶g̶a̶n̶g̶ bằng dấu kết hợp Unicode",
+    "action": null
+  },
+  "upside-down-text": {
+    "name": "Lật ngược chữ",
+    "description": "Xoay ngược dòng văn bản lộn từ trên xuống (ʇxǝʇ uʍop ǝpısdn)",
+    "action": null
+  },
+  "small-caps-text": {
+    "name": "Tạo chữ IN HOA NHỎ",
+    "description": "Chuyển văn bản sang kiểu chữ sᴍᴀʟʟ ᴄᴀᴘs Unicode",
+    "action": null
+  },
+  "bubble-text": {
+    "name": "Tạo chữ bong bóng",
+    "description": "Đóng khung chữ cái dạng tròn Ⓒⓘⓡⓒⓛⓔⓓ hoặc vuông độc đáo",
+    "action": null
+  },
+  "fancy-to-plain-text": {
+    "name": "Chuyển chữ kiểu về chữ thường",
+    "description": "Đưa văn bản trang trí Unicode về lại ký tự chữ cái thông thường",
+    "action": null
+  },
+  "color-tools": {
+    "name": "Chọn & Chuyển đổi mã màu",
+    "description": "Chọn màu và chuyển đổi giữa HEX, RGB, HSL, HSV và OKLCH",
+    "action": null
+  },
+  "palette-generator": {
+    "name": "Tạo bảng phối màu",
+    "description": "Tạo màu phối hài hòa, sắc độ đậm nhạt và thang màu đầy đủ",
+    "action": null
+  },
+  "gradient-generator": {
+    "name": "Tạo dải màu Gradient",
+    "description": "Thiết kế CSS gradient tuyến tính, tỏa tròn và hình nón",
+    "action": null
+  },
+  "css-shadow": {
+    "name": "Tạo đổ bóng CSS",
+    "description": "Thiết kế CSS box-shadow nhiều lớp kèm khung xem trước trực tiếp",
+    "action": null
+  },
+  "border-radius": {
+    "name": "Bo góc CSS (Border Radius)",
+    "description": "Tùy chỉnh độ bo tròn từng góc và xuất mã CSS border-radius",
+    "action": null
+  },
+  "contrast-checker": {
+    "name": "Kiểm tra độ tương phản màu",
+    "description": "Đo tỷ lệ tương phản màu chuẩn WCAG 2 cho chữ và giao diện",
+    "action": null
+  },
+  "type-scale": {
+    "name": "Thang tỷ lệ chữ (Type Scale)",
+    "description": "Tạo thang kích thước chữ theo tỷ lệ chuẩn và xuất mã CSS",
+    "action": null
+  },
+  "font-pairing": {
+    "name": "Phối cặp phông chữ",
+    "description": "Thử nghiệm các cặp phông chữ tiêu đề và nội dung ăn ý",
+    "action": null
+  },
+  "font-inspector": {
+    "name": "Xem trước phông chữ",
+    "description": "Xem thử tệp phông chữ trên máy cùng bảng mẫu ký tự chi tiết",
+    "action": "Xem trước phông chữ"
+  },
+  "svg-tools": {
+    "name": "Trình xem SVG",
+    "description": "Xem trước và kiểm tra tệp SVG an toàn",
+    "action": "Mở SVG"
+  },
+  "svg-optimizer": {
+    "name": "Tối ưu hóa SVG",
+    "description": "Thu gọn mã SVG và loại bỏ siêu dữ liệu thừa từ trình thiết kế",
+    "action": "Tối ưu SVG"
+  },
+  "svg-to-png": {
+    "name": "SVG sang PNG",
+    "description": "Xuất ảnh vector SVG sang ảnh PNG sắc nét ở mọi kích thước",
+    "action": "Chuyển sang PNG"
+  },
+  "svg-inspector": {
+    "name": "Phân tích cấu trúc SVG",
+    "description": "Kiểm tra viewBox, kích thước, phần tử và báo cáo độ an toàn của SVG",
+    "action": null
+  },
+  "aspect-ratio": {
+    "name": "Tính tỷ lệ khung hình",
+    "description": "Tính toán và quy đổi kích thước theo đúng tỷ lệ khung hình",
+    "action": null
+  },
+  "spacing-calculator": {
+    "name": "Tính khoảng cách CSS",
+    "description": "Quy đổi px ⇄ rem và tạo thang khoảng cách dưới dạng biến CSS",
+    "action": null
+  },
+  "text-shadow-generator": {
+    "name": "Tạo bóng chữ CSS",
+    "description": "Thiết kế bóng chữ nhiều lớp, hiệu ứng 3D và phong cách Neo-Brutalism",
+    "action": null
+  },
+  "glassmorphism-generator": {
+    "name": "Tạo hiệu ứng kính mờ",
+    "description": "Thiết kế thẻ giao diện kính mờ (Glassmorphism) với backdrop blur",
+    "action": null
+  },
+  "neumorphism-generator": {
+    "name": "Tạo hiệu ứng Neumorphism",
+    "description": "Thiết kế bề mặt Soft UI mềm mại: phẳng, lõm, lồi và nhấn chìm",
+    "action": null
+  },
+  "neo-brutalism-generator": {
+    "name": "Tạo giao diện Neo-Brutalism",
+    "description": "Thiết kế viền dày, bóng đổ cứng và trạng thái nhấn đậm cá tính",
+    "action": null
+  },
+  "css-button-generator": {
+    "name": "Tạo nút bấm CSS",
+    "description": "Thiết kế nút nền đặc, viền, dịu nhẹ và Neo-Brutalism kèm hiệu ứng hover",
+    "action": null
+  },
+  "css-blob-generator": {
+    "name": "Tạo hình khối mềm CSS Blob",
+    "description": "Tạo hình khối uốn lượn tự nhiên thuần bằng thuộc tính border-radius",
+    "action": null
+  },
+  "css-noise-generator": {
+    "name": "Tạo hiệu ứng nhiễu hạt CSS",
+    "description": "Tạo vân hạt (grain texture) bằng mã SVG nội tuyến siêu nhẹ",
+    "action": null
+  },
+  "clamp-generator": {
+    "name": "Tạo hàm CSS clamp()",
+    "description": "Tính cỡ chữ và khoảng cách co giãn mượt giữa hai độ rộng màn hình",
+    "action": null
+  },
+  "responsive-font-calculator": {
+    "name": "Tính cỡ chữ Responsive",
+    "description": "Tạo cỡ chữ tự động co giãn theo màn hình bằng hàm clamp()",
+    "action": null
+  },
+  "color-blindness-simulator": {
+    "name": "Mô phỏng mù màu",
+    "description": "Xem hình ảnh và bảng màu dưới góc nhìn của người khiếm khuyết sắc giác",
+    "action": "Kiểm tra mù màu"
+  },
+  "background-generator": {
+    "name": "Tạo ảnh nền thiết kế",
+    "description": "Tạo hình nền chuyển màu lưới, gradient, nhiễu hạt và họa tiết ở mọi cỡ",
+    "action": null
+  },
+  "mesh-gradient-generator": {
+    "name": "Tạo nền Mesh Gradient",
+    "description": "Hòa trộn nhiều sắc màu tạo dải chuyển màu lưới mềm mại",
+    "action": null
+  },
+  "pattern-generator": {
+    "name": "Tạo họa tiết lặp (Pattern)",
+    "description": "Tạo nền chấm bi, lưới ô, kẻ sọc, gợn sóng, caro và hình học",
+    "action": null
+  },
+  "noise-texture-generator": {
+    "name": "Tạo vân nhiễu hạt PNG",
+    "description": "Tạo lớp phủ kết cấu nhiễu hạt (grain) xuất ra tệp PNG",
+    "action": null
+  },
+  "css-pattern-generator": {
+    "name": "Tạo họa tiết nền CSS",
+    "description": "Tạo các mẫu họa tiết có thể sao chép làm hình nền thuần CSS",
+    "action": null
+  },
+  "file-inspector": {
+    "name": "Kiểm tra chi tiết tệp",
+    "description": "Xem loại tệp, chữ ký định dạng, siêu dữ liệu và mã HEX của mọi tệp",
+    "action": "Kiểm tra tệp"
+  },
+  "zip-tool": {
+    "name": "Giải nén tệp ZIP",
+    "description": "Duyệt nội dung tệp ZIP và giải nén những tệp được chọn",
+    "action": "Mở tệp ZIP"
+  },
+  "zip-create": {
+    "name": "Tạo tệp nén ZIP",
+    "description": "Đóng gói các tệp và thư mục thành một tệp ZIP",
+    "action": "Nén vào ZIP"
+  },
+  "file-type-detector": {
+    "name": "Nhận diện định dạng tệp",
+    "description": "Xác định định dạng thực dựa trên nội dung bên trong thay vì tên tệp",
+    "action": null
+  },
+  "file-size-analyzer": {
+    "name": "Phân tích dung lượng tệp",
+    "description": "Xem những tệp nào đang chiếm nhiều dung lượng nhất trong thư mục",
+    "action": "Phân tích dung lượng"
+  },
+  "batch-rename": {
+    "name": "Đổi tên tệp hàng loạt",
+    "description": "Đổi tên nhiều tệp cùng lúc theo quy tắc, sau đó tải về dạng ZIP",
+    "action": "Đổi tên tệp"
+  },
+  "duplicate-files": {
+    "name": "Tìm tệp trùng lặp",
+    "description": "Tìm các tệp giống hệt nhau dựa trên mã Hash nội dung",
+    "action": "Tìm tệp trùng"
+  },
+  "file-compare": {
+    "name": "So sánh hai tệp",
+    "description": "Kiểm tra hai tệp có trùng khớp hoàn toàn từng byte hay không",
+    "action": "So sánh tệp"
+  },
+  "folder-inspector": {
+    "name": "Tổng quan thư mục",
+    "description": "Đếm và thống kê số lượng tệp theo từng loại trong thư mục thả vào",
+    "action": null
+  },
+  "zip-browser": {
+    "name": "Duyệt tệp nén ZIP",
+    "description": "Xem nội dung bên trong tệp ZIP mà không cần giải nén",
+    "action": null
+  },
+  "hex-viewer": {
+    "name": "Trình xem mã HEX",
+    "description": "Xem dữ liệu byte thô của tệp dưới dạng HEX và ASCII, kèm tìm kiếm và phân tích",
+    "action": "Xem mã byte"
+  },
+  "unit-converter": {
+    "name": "Chuyển đổi đơn vị",
+    "description": "Đổi đơn vị chiều dài, khối lượng, nhiệt độ, dung lượng, tốc độ và nhiều loại khác",
+    "action": null
+  },
+  "length-converter": {
+    "name": "Đổi đơn vị chiều dài",
+    "description": "Chuyển đổi nhanh giữa các đơn vị đo chiều dài",
+    "action": null
+  },
+  "weight-converter": {
+    "name": "Đổi đơn vị khối lượng",
+    "description": "Chuyển đổi nhanh giữa các đơn vị đo khối lượng và trọng lượng",
+    "action": null
+  },
+  "temperature-converter": {
+    "name": "Đổi đơn vị nhiệt độ",
+    "description": "Chuyển đổi tức thì giữa các đơn vị đo nhiệt độ (°C, °F, K)",
+    "action": null
+  },
+  "speed-converter": {
+    "name": "Đổi đơn vị tốc độ",
+    "description": "Chuyển đổi tức thì giữa các đơn vị đo vận tốc",
+    "action": null
+  },
+  "area-converter": {
+    "name": "Đổi đơn vị diện tích",
+    "description": "Chuyển đổi tức thì giữa các đơn vị đo diện tích",
+    "action": null
+  },
+  "volume-converter": {
+    "name": "Đổi đơn vị thể tích",
+    "description": "Chuyển đổi tức thì giữa các đơn vị đo thể tích và dung tích",
+    "action": null
+  },
+  "bytes-converter": {
+    "name": "Đổi đơn vị dung lượng",
+    "description": "Chuyển đổi tức thì giữa các đơn vị lưu trữ dữ liệu (Byte, KB, MB, GB, TB)",
+    "action": null
+  },
+  "percentage-calculator": {
+    "name": "Tính phần trăm",
+    "description": "Tính giá trị phần trăm, tỷ lệ phần trăm, mức tăng giảm và chênh lệch",
+    "action": null
+  },
+  "percentage-change": {
+    "name": "Tính phần trăm thay đổi",
+    "description": "Tính tỷ lệ phần trăm tăng hoặc giảm giữa hai giá trị",
+    "action": null
+  },
+  "ratio-calculator": {
+    "name": "Tính tỷ lệ",
+    "description": "Rút gọn tỷ lệ và giải bài toán tỷ lệ thức a : b = c : x",
+    "action": null
+  },
+  "compound-interest": {
+    "name": "Tính lãi kép",
+    "description": "Tính mức tăng trưởng vốn kèm khoản góp định kỳ qua từng năm",
+    "action": null
+  },
+  "cagr-calculator": {
+    "name": "Tính tốc độ tăng trưởng CAGR",
+    "description": "Tính tỷ lệ tăng trưởng kép hằng năm (CAGR) giữa hai giá trị",
+    "action": null
+  },
+  "loan-calculator": {
+    "name": "Tính khoản vay",
+    "description": "Tính tiền trả hằng tháng, tổng tiền lãi và lịch trả nợ chi tiết",
+    "action": null
+  },
+  "emi-calculator": {
+    "name": "Tính trả góp hằng tháng (EMI)",
+    "description": "Tính khoản thanh toán cố định hằng tháng (EMI) cho mọi khoản vay",
+    "action": null
+  },
+  "discount-calculator": {
+    "name": "Tính giá sau giảm",
+    "description": "Tính giá khuyến mãi, số tiền tiết kiệm và mức giảm giá cộng dồn",
+    "action": null
+  },
+  "tip-calculator": {
+    "name": "Tính tiền tip",
+    "description": "Tính tiền tip và chia đều hóa đơn nhanh chóng",
+    "action": null
+  },
+  "time-calculator": {
+    "name": "Cộng trừ thời gian",
+    "description": "Cộng và trừ giờ, phút, giây một cách chính xác",
+    "action": null
+  },
+  "date-difference": {
+    "name": "Tính khoảng cách ngày",
+    "description": "Đếm số ngày, số tuần và ngày làm việc giữa hai mốc thời gian",
+    "action": null
+  },
+  "timezone-converter": {
+    "name": "Chuyển đổi múi giờ",
+    "description": "So sánh và quy đổi một thời điểm giữa nhiều múi giờ khác nhau",
+    "action": null
+  },
+  "dpi-calculator": {
+    "name": "Tính DPI & kích thước in",
+    "description": "Quy đổi giữa pixel, kích thước in thực tế và mật độ điểm ảnh DPI",
+    "action": null
+  },
+  "resolution-calculator": {
+    "name": "Tính độ phân giải màn hình",
+    "description": "Tính số megapixel, tỷ lệ khung hình và mật độ điểm ảnh (PPI)",
+    "action": null
+  },
+  "scientific-calculator": {
+    "name": "Máy tính khoa học",
+    "description": "Tính lượng giác, logarit, lũy thừa, giai thừa kèm lịch sử phép tính",
+    "action": null
+  },
+  "simple-interest": {
+    "name": "Tính lãi đơn",
+    "description": "Tính tiền lãi trên vốn gốc ban đầu không ghép lãi",
+    "action": null
+  },
+  "sip-calculator": {
+    "name": "Tính đầu tư định kỳ (SIP)",
+    "description": "Dự tính giá trị tương lai của kế hoạch đầu tư tích lũy hằng tháng",
+    "action": null
+  },
+  "inflation-calculator": {
+    "name": "Tính trượt giá lạm phát",
+    "description": "Ước tính chi phí tương lai và sức mua của đồng tiền theo thời gian",
+    "action": null
+  },
+  "savings-goal": {
+    "name": "Lập mục tiêu tiết kiệm",
+    "description": "Tính thời gian cần thiết để đạt được số tiền tiết kiệm mong muốn",
+    "action": null
+  },
+  "rule-of-72": {
+    "name": "Quy tắc 72",
+    "description": "Ước tính nhanh số năm để khoản đầu tư tăng gấp đôi giá trị",
+    "action": null
+  },
+  "unit-price": {
+    "name": "So sánh đơn giá",
+    "description": "So sánh xem gói sản phẩm nào tiết kiệm hơn tính theo gram, ml hoặc chiếc",
+    "action": null
+  },
+  "vat-calculator": {
+    "name": "Tính thuế VAT",
+    "description": "Cộng thêm hoặc tách thuế VAT / thuế bán hàng khỏi giá sản phẩm",
+    "action": null
+  },
+  "average-calculator": {
+    "name": "Tính trung bình cộng",
+    "description": "Tính giá trị trung bình, tổng và số lượng phần tử của một dãy số",
+    "action": null
+  },
+  "weighted-average": {
+    "name": "Tính trung bình có trọng số",
+    "description": "Tính điểm hoặc giá trị trung bình khi mỗi phần tử có hệ số riêng",
+    "action": null
+  },
+  "prime-checker": {
+    "name": "Kiểm tra số nguyên tố",
+    "description": "Kiểm tra số nguyên tố, phân tích thừa số nguyên tố và tìm số nguyên tố kế tiếp",
+    "action": null
+  },
+  "gcd-lcm": {
+    "name": "Tính ƯCLN & BCNN",
+    "description": "Tìm ước chung lớn nhất và bội chung nhỏ nhất của các số",
+    "action": null
+  },
+  "factorial-calculator": {
+    "name": "Tính giai thừa",
+    "description": "Tính giá trị chính xác của n! kể cả với các số lớn",
+    "action": null
+  },
+  "exponent-calculator": {
+    "name": "Tính lũy thừa & căn bậc n",
+    "description": "Tính nhanh số mũ lũy thừa và căn bậc n bất kỳ",
+    "action": null
+  },
+  "logarithm-calculator": {
+    "name": "Tính logarit",
+    "description": "Tính logarit với cơ số bất kỳ, logarit tự nhiên (ln) và log₂",
+    "action": null
+  },
+  "modulo-calculator": {
+    "name": "Tính phép chia lấy dư (Modulo)",
+    "description": "Tính số dư chuẩn modulo, phần dư phép chia và thương nguyên",
+    "action": null
+  },
+  "quadratic-solver": {
+    "name": "Giải phương trình bậc hai",
+    "description": "Tìm nghiệm thực và nghiệm phức của phương trình ax² + bx + c = 0",
+    "action": null
+  },
+  "fraction-calculator": {
+    "name": "Máy tính phân số",
+    "description": "Cộng, trừ, nhân, chia và rút gọn phân số",
+    "action": null
+  },
+  "split-bill": {
+    "name": "Chia tiền hóa đơn",
+    "description": "Chia đều hóa đơn và tiền tip cho nhiều người trong nhóm",
+    "action": null
+  },
+  "proportion-calculator": {
+    "name": "Tính tỷ lệ thức",
+    "description": "Tìm ẩn x trong tỷ lệ thức a : b = c : x và rút gọn tỷ lệ",
+    "action": null
+  },
+  "mortgage-calculator": {
+    "name": "Tính vay mua nhà",
+    "description": "Tính khoản trả góp hằng tháng, tổng lãi vay thế chấp và bảng khấu hao nợ",
+    "action": null
+  },
+  "world-clock": {
+    "name": "Đồng hồ thế giới",
+    "description": "Xem giờ hiện tại ở các thành phố và múi giờ trên toàn cầu",
+    "action": null
+  },
+  "qr-generator": {
+    "name": "Tạo mã QR",
+    "description": "Tạo mã QR cho liên kết, văn bản, Wi-Fi, danh bạ... xuất ra PNG hoặc SVG",
+    "action": null
+  },
+  "wifi-qr": {
+    "name": "Tạo mã QR Wi-Fi",
+    "description": "Giúp khách kết nối mạng Wi-Fi ngay chỉ bằng một lần quét mã",
+    "action": null
+  },
+  "vcard-qr": {
+    "name": "Tạo mã QR danh bạ (vCard)",
+    "description": "Tạo danh thiếp điện tử lưu nhanh thông tin liên hệ khi quét mã QR",
+    "action": null
+  },
+  "qr-scanner": {
+    "name": "Quét mã QR",
+    "description": "Đọc nội dung mã QR từ ảnh tải lên, ảnh chụp màn hình hoặc camera",
+    "action": "Quét mã QR"
+  },
+  "barcode-generator": {
+    "name": "Tạo mã vạch (Barcode)",
+    "description": "Tạo các chuẩn mã vạch Code 128, EAN-13, UPC-A, EAN-8 và Code 39",
+    "action": null
+  },
+  "ean-barcode": {
+    "name": "Tạo mã vạch EAN-13",
+    "description": "Tạo mã vạch hàng hóa bán lẻ chuẩn EAN-13 tự động tính số kiểm tra",
+    "action": null
+  },
+  "upc-barcode": {
+    "name": "Tạo mã vạch UPC-A",
+    "description": "Tạo mã vạch sản phẩm bán lẻ theo chuẩn Bắc Mỹ (Mỹ/Canada)",
+    "action": null
+  },
+  "week-number": {
+    "name": "Tra cứu số tuần trong năm",
+    "description": "Xem số thứ tự tuần chuẩn ISO, ngày thứ mấy trong năm và khoảng ngày của tuần",
+    "action": null
+  },
+  "iso-8601-formatter": {
+    "name": "Định dạng ngày giờ ISO 8601",
+    "description": "Chuyển đổi ngày giờ sang chuẩn ISO 8601, RFC 2822, Unix timestamp và các định dạng khác",
+    "action": null
+  },
+  "relative-time": {
+    "name": "Tính thời gian tương đối",
+    "description": "Hiển thị khoảng cách thời gian dạng “3 ngày trước” hoặc “sau 2 giờ nữa” cho bất kỳ mốc nào",
+    "action": null
+  },
+  "countdown-timer": {
+    "name": "Đếm ngược ngày sự kiện",
+    "description": "Đếm ngược trực tiếp đến (hoặc tính thời gian đã qua từ) một ngày bất kỳ",
+    "action": null
+  },
+  "duration-calculator": {
+    "name": "Tính tổng thời lượng",
+    "description": "Cộng các khoảng thời lượng như 1h 30m + 2:20:00 và đổi sang chuẩn ISO 8601",
+    "action": null
+  },
+  "working-days": {
+    "name": "Tính ngày làm việc",
+    "description": "Đếm số ngày làm việc giữa hai mốc thời gian, tự động trừ cuối tuần và ngày lễ",
+    "action": null
+  },
+  "add-days": {
+    "name": "Cộng / Trừ số ngày",
+    "description": "Tìm ngày chính xác cách một mốc thời gian N ngày về trước hoặc sau",
+    "action": null
+  },
+  "random-number": {
+    "name": "Quay số ngẫu nhiên",
+    "description": "Tạo số ngẫu nhiên an toàn trong khoảng bất kỳ, tùy chọn không trùng lặp hoặc sắp xếp",
+    "action": null
+  },
+  "random-color": {
+    "name": "Tạo màu ngẫu nhiên",
+    "description": "Sinh màu sắc ngẫu nhiên kèm mã HEX, RGB và HSL",
+    "action": null
+  },
+  "random-name": {
+    "name": "Tạo tên ngẫu nhiên",
+    "description": "Sinh họ tên giả định và tên người dùng (username) phục vụ kiểm thử",
+    "action": null
+  },
+  "random-picker": {
+    "name": "Bốc thăm ngẫu nhiên",
+    "description": "Chọn người trúng giải hoặc xáo trộn danh sách một cách công bằng",
+    "action": null
+  },
+  "dice-roller": {
+    "name": "Đổ xúc xắc & Tung đồng xu",
+    "description": "Gieo xúc xắc nhiều mặt (d4–d100) hoặc tung đồng xu sấp ngửa",
+    "action": null
+  },
+  "px-to-rem": {
+    "name": "Chuyển đổi px ⇄ rem / em",
+    "description": "Quy đổi qua lại giữa pixel và rem, em theo cỡ chữ gốc bất kỳ",
+    "action": null
+  },
+  "viewport-calculator": {
+    "name": "Tính đơn vị Viewport",
+    "description": "Quy đổi các đơn vị vw, vh, vmin và vmax sang pixel",
+    "action": null
+  },
+  "grid-calculator": {
+    "name": "Tính lưới thiết kế 8px",
+    "description": "Căn chỉnh kích thước chuẩn theo hệ lưới 8 điểm (hoặc bước lưới tùy chọn)",
+    "action": null
+  },
+  "golden-ratio": {
+    "name": "Tính tỷ lệ vàng",
+    "description": "Chia kích thước theo tỷ lệ vàng (φ) và tạo thang cỡ chữ hài hòa",
+    "action": null
+  },
+  "number-base-converter": {
+    "name": "Chuyển đổi hệ cơ số",
+    "description": "Đổi qua lại nhị phân, bát phân, thập phân, HEX và mọi hệ cơ số từ 2–36 với số lớn tùy ý",
+    "action": null
+  },
+  "roman-numerals": {
+    "name": "Chuyển đổi số La Mã",
+    "description": "Đổi số tự nhiên sang chữ số La Mã và ngược lại (1–3999)",
+    "action": null
+  },
+  "number-to-words": {
+    "name": "Đọc số thành chữ",
+    "description": "Chuyển đổi số bất kỳ sang dạng chữ viết tiếng Anh chuẩn xác",
+    "action": null
+  },
+  "amount-in-words": {
+    "name": "Viết số tiền bằng chữ",
+    "description": "Chuyển số tiền thành dòng chữ chuẩn dùng ghi trên séc và hóa đơn",
+    "action": null
+  },
+  "stopwatch": {
+    "name": "Đồng hồ bấm giờ",
+    "description": "Bấm giờ chính xác kèm tính năng ghi thời gian từng vòng (lap)",
+    "action": null
+  },
+  "timer": {
+    "name": "Đồng hồ hẹn giờ",
+    "description": "Đếm ngược theo phút và giây kèm chuông báo khi hết giờ",
+    "action": null
+  },
+  "pomodoro-timer": {
+    "name": "Đồng hồ Pomodoro",
+    "description": "Chia phiên tập trung làm việc và nghỉ giải lao (25/5/15 phút) có âm báo",
+    "action": null
+  },
+  "bmi-calculator": {
+    "name": "Tính chỉ số BMI",
+    "description": "Tính chỉ số khối cơ thể (BMI) và mức cân nặng lý tưởng theo chiều cao",
+    "action": null
+  },
+  "calorie-calculator": {
+    "name": "Tính lượng calo hằng ngày (TDEE)",
+    "description": "Ước tính mức calo cần nạp mỗi ngày để giữ cân, giảm cân hoặc tăng cân",
+    "action": null
+  },
+  "age-calculator": {
+    "name": "Tính tuổi chính xác",
+    "description": "Tính số tuổi chi tiết theo năm, tháng, ngày và đếm ngược tới sinh nhật tiếp theo",
+    "action": null
+  },
+  "fuel-cost-calculator": {
+    "name": "Tính chi phí xăng xe",
+    "description": "Ước tính tiền nhiên liệu chuyến đi dựa trên quãng đường, mức tiêu hao và giá xăng",
+    "action": null
+  },
+  "electricity-cost-calculator": {
+    "name": "Tính tiền điện thiết bị",
+    "description": "Tính chi phí điện năng tiêu thụ của thiết bị theo ngày, tháng và năm",
+    "action": null
+  },
+  "pace-calculator": {
+    "name": "Tính pace chạy bộ",
+    "description": "Tính pace, vận tốc chạy và dự đoán thành tích hoàn thành cự ly",
+    "action": null
+  },
+  "password-generator": {
+    "name": "Tạo mật khẩu mạnh",
+    "description": "Sinh mật khẩu ngẫu nhiên bảo mật cao kèm đánh giá độ mạnh (entropy)",
+    "action": null
+  },
+  "passphrase-generator": {
+    "name": "Tạo cụm mật khẩu dễ nhớ",
+    "description": "Sinh cụm từ mật khẩu (passphrase) ghép từ nhiều từ vừa an toàn vừa dễ nhớ",
+    "action": null
+  },
+  "random-string": {
+    "name": "Tạo chuỗi ký tự ngẫu nhiên",
+    "description": "Sinh chuỗi ngẫu nhiên từ bộ ký tự tùy chọn",
+    "action": null
+  },
+  "secret-generator": {
+    "name": "Tạo khóa bí mật (Secret Key)",
+    "description": "Sinh khóa bảo mật 256-bit dưới dạng HEX, Base64 hoặc Base64URL",
+    "action": null
+  },
+  "exif-viewer": {
+    "name": "Xem dữ liệu EXIF ảnh",
+    "description": "Kiểm tra toàn bộ thông tin ẩn (vị trí, thiết bị, thông số chụp) trong bức ảnh",
+    "action": null
+  },
+  "exif-remover": {
+    "name": "Xóa dữ liệu EXIF ảnh",
+    "description": "Gỡ bỏ thông tin định vị GPS và thông số máy ảnh khỏi tệp ảnh để bảo vệ quyền riêng tư",
+    "action": null
+  },
+  "text-redactor": {
+    "name": "Che thông tin nhạy cảm",
+    "description": "Tự động ẩn hoặc bôi đen email, số điện thoại, số thẻ và tên riêng trong văn bản",
+    "action": "Che thông tin"
+  },
+  "jwt-inspect": {
+    "name": "Kiểm tra JWT Token",
+    "description": "Xem chi tiết payload (claims) và thời hạn hiệu lực của JWT trước khi sử dụng",
+    "action": null
+  },
+  "random-hex": {
+    "name": "Tạo mã HEX ngẫu nhiên",
+    "description": "Sinh chuỗi thập lục phân (HEX) ngẫu nhiên an toàn mật mã",
+    "action": null
+  },
+  "random-base64": {
+    "name": "Tạo chuỗi Base64 / Khóa ngẫu nhiên",
+    "description": "Sinh chuỗi byte ngẫu nhiên an toàn dưới dạng HEX, Base64 và Base64URL",
+    "action": null
+  },
+  "pin-generator": {
+    "name": "Tạo mã PIN ngẫu nhiên",
+    "description": "Sinh mã PIN chữ số ngẫu nhiên an toàn với độ dài tùy chọn",
+    "action": null
+  },
+  "file-hash": {
+    "name": "Tính mã Hash / Checksum tệp",
+    "description": "Tính SHA-256, SHA-384, SHA-512 và SHA-1 của tệp bất kỳ để đối chiếu tính toàn vẹn",
+    "action": "Kiểm tra Checksum"
+  },
+  "encrypt-file": {
+    "name": "Mã hóa tệp tin",
+    "description": "Khóa bảo vệ mọi tệp tin bằng mật khẩu theo chuẩn AES-256-GCM",
+    "action": "Mã hóa"
+  },
+  "decrypt-file": {
+    "name": "Giải mã tệp tin",
+    "description": "Mở khóa tệp .enc đã được tạo bằng công cụ Mã hóa tệp tin",
+    "action": null
+  },
+  "encrypt-text": {
+    "name": "Mã hóa văn bản",
+    "description": "Biến nội dung tin nhắn thành chuỗi Base64 được bảo vệ bằng mật khẩu",
+    "action": null
+  },
+  "decrypt-text": {
+    "name": "Giải mã văn bản",
+    "description": "Đọc lại nội dung tin nhắn đã khóa bằng công cụ Mã hóa văn bản",
+    "action": null
+  },
+  "totp-generator": {
+    "name": "Tạo mã xác thực 2FA (TOTP)",
+    "description": "Sinh mã xác thực 2 lớp theo thời gian thực từ khóa bí mật hoặc liên kết otpauth:// kèm mã QR",
+    "action": null
+  },
+  "key-pair-generator": {
+    "name": "Tạo cặp khóa mật mã",
+    "description": "Sinh cặp khóa Ed25519, RSA và ECDSA ở các định dạng OpenSSH, PEM và JWK",
+    "action": null
+  },
+  "ssh-key-generator": {
+    "name": "Tạo khóa SSH",
+    "description": "Sinh cặp khóa id_ed25519 / id_rsa dùng ngay cho ~/.ssh và GitHub",
+    "action": null
+  },
+  "rsa-key-generator": {
+    "name": "Tạo khóa RSA",
+    "description": "Sinh cặp khóa RSA 2048–4096-bit chuẩn định dạng PEM (SPKI / PKCS#8)",
+    "action": null
+  },
+  "audio-inspector": {
+    "name": "Phân tích tệp âm thanh",
+    "description": "Xem định dạng, thời lượng, tần số lấy mẫu, thẻ metadata và dạng sóng âm",
+    "action": "Phân tích âm thanh"
+  },
+  "audio-waveform": {
+    "name": "Tạo ảnh sóng âm (Waveform)",
+    "description": "Vẽ và xuất hình ảnh biểu đồ sóng âm cho bất kỳ tệp âm thanh nào",
+    "action": null
+  },
+  "audio-trimmer": {
+    "name": "Cắt âm thanh",
+    "description": "Cắt lấy một đoạn âm thanh tùy chọn và lưu dưới định dạng WAV",
+    "action": "Cắt âm thanh"
+  },
+  "video-inspector": {
+    "name": "Xem thông tin Video",
+    "description": "Kiểm tra thời lượng, độ phân giải và xem trước khung hình của video",
+    "action": "Phân tích video"
+  },
+  "video-frames": {
+    "name": "Trích xuất khung hình Video",
+    "description": "Tách và lưu khung hình tại thời điểm bất kỳ hoặc theo chu kỳ thành tệp ảnh",
+    "action": "Tách khung hình"
+  },
+  "video-thumbnails": {
+    "name": "Tạo lưới ảnh thu nhỏ Video",
+    "description": "Tạo bảng lưới ảnh xem trước chia đều theo thời lượng của video",
+    "action": null
+  },
+  "video-to-gif": {
+    "name": "Chuyển Video sang GIF",
+    "description": "Biến đoạn video ngắn thành ảnh động GIF mượt mà",
+    "action": "Tạo ảnh GIF"
+  },
+  "gif-frames": {
+    "name": "Tách khung hình ảnh GIF",
+    "description": "Tách ảnh động GIF thành từng khung hình tĩnh riêng lẻ",
+    "action": "Tách khung hình GIF"
+  },
+  "audio-spectrogram": {
+    "name": "Phổ tần số âm thanh (Spectrogram)",
+    "description": "Trực quan hóa dải tần số theo thời gian và xác định cao độ chủ đạo",
+    "action": "Xem phổ âm"
+  },
+  "extract-audio": {
+    "name": "Tách âm thanh từ Video",
+    "description": "Trích xuất nhạc nền từ video sang tệp WAV (hỗ trợ cắt đoạn và làm mượt đầu cuối)",
+    "action": "Tách âm thanh"
+  },
+  "audio-volume": {
+    "name": "Điều chỉnh âm lượng",
+    "description": "Tăng hoặc giảm âm lượng tệp âm thanh kèm hiệu ứng nhỏ dần / to dần",
+    "action": null
+  },
+  "audio-fade": {
+    "name": "Hiệu ứng Fade In / Out âm thanh",
+    "description": "Thêm hiệu ứng âm thanh vào êm và tắt dần mượt mà cho đoạn thu",
+    "action": null
+  },
+  "video-trim": {
+    "name": "Cắt ngắn Video",
+    "description": "Cắt lấy một đoạn clip từ video gốc và lưu lại nhanh chóng",
+    "action": "Cắt video"
+  },
+  "video-crop": {
+    "name": "Cắt khung hình Video",
+    "description": "Cắt vùng hiển thị video theo tỷ lệ 1:1, 9:16, 4:5 hoặc 16:9",
+    "action": null
+  },
+  "video-compress": {
+    "name": "Nén dung lượng Video",
+    "description": "Giảm kích thước tệp video bằng cách tối ưu độ phân giải và bitrate",
+    "action": "Nén video"
+  },
+  "video-resize": {
+    "name": "Đổi kích thước Video",
+    "description": "Thu nhỏ độ phân giải video về kích thước bất kỳ",
+    "action": null
+  },
+  "mute-video": {
+    "name": "Tắt tiếng Video",
+    "description": "Xóa toàn bộ âm thanh để tạo bản sao video không tiếng",
+    "action": null
+  },
+  "gif-maker-media": {
+    "name": "Ghép ảnh thành GIF",
+    "description": "Kết hợp nhiều bức ảnh tĩnh thành một ảnh động GIF",
+    "action": null
+  },
+  "screen-recorder": {
+    "name": "Quay màn hình",
+    "description": "Ghi hình toàn màn hình, cửa sổ hoặc tab trình duyệt kèm âm thanh hệ thống và micro",
+    "action": null
+  },
+  "webcam-recorder": {
+    "name": "Quay video Webcam",
+    "description": "Ghi hình trực tiếp từ camera và micro trên thiết bị của bạn",
+    "action": null
+  },
+  "voice-recorder": {
+    "name": "Ghi âm giọng nói",
+    "description": "Thu âm trực tiếp từ micro và lưu dưới dạng WebM/M4A hoặc WAV",
+    "action": null
+  },
+  "webcam-photo": {
+    "name": "Chụp ảnh Webcam",
+    "description": "Chụp ảnh trực tiếp bằng camera máy tính có hẹn giờ đếm ngược",
+    "action": null
+  },
+  "audio-speed": {
+    "name": "Đổi tốc độ âm thanh",
+    "description": "Tua nhanh hoặc làm chậm âm thanh (cao độ thay đổi theo như băng từ)",
+    "action": null
+  },
+  "audio-tempo": {
+    "name": "Đổi nhịp độ âm thanh (Giữ tông)",
+    "description": "Tăng hoặc giảm tốc độ phát mà không làm biến dạng tông giọng",
+    "action": null
+  },
+  "audio-pitch": {
+    "name": "Đổi cao độ âm thanh (Pitch)",
+    "description": "Nâng hoặc hạ tông theo từng nửa cung mà vẫn giữ nguyên thời lượng",
+    "action": null
+  },
+  "reverse-audio": {
+    "name": "Đảo ngược âm thanh",
+    "description": "Phát ngược đoạn ghi âm từ cuối về đầu",
+    "action": null
+  },
+  "normalize-audio": {
+    "name": "Chuẩn hóa âm lượng (Normalize)",
+    "description": "Cân chỉnh biên độ để đỉnh âm thanh lớn nhất đạt ngưỡng chuẩn mong muốn",
+    "action": null
+  },
+  "remove-silence": {
+    "name": "Cắt khoảng lặng âm thanh",
+    "description": "Tự động loại bỏ các đoạn nghỉ dài và khoảng im lặng ở đầu, cuối bản thu",
+    "action": null
+  },
+  "stereo-to-mono": {
+    "name": "Chuyển đổi kênh Stereo ↔ Mono",
+    "description": "Gộp thành kênh đơn (Mono), nhân bản lên kênh đôi (Stereo), đảo hoặc tách kênh trái/phải",
+    "action": null
+  },
+  "audio-converter": {
+    "name": "Chuyển đổi âm thanh sang WAV",
+    "description": "Đổi MP3, M4A, Ogg, FLAC hoặc âm thanh video sang WAV (16/24/32-bit, tần số lấy mẫu tùy chọn)",
+    "action": "Đổi sang WAV"
+  },
+  "audio-joiner": {
+    "name": "Ghép nối âm thanh",
+    "description": "Nối nhiều tệp âm thanh thành một bản duy nhất, hỗ trợ chèn khoảng nghỉ hoặc chuyển mượt (crossfade)",
+    "action": null
+  },
+  "tone-generator": {
+    "name": "Tạo âm tần mẫu (Tone)",
+    "description": "Phát sóng âm hình sin, vuông, răng cưa và tam giác ở bất kỳ tần số nào",
+    "action": null
+  },
+  "noise-generator": {
+    "name": "Tạo tiếng ồn trắng / hồng / nâu",
+    "description": "Phát âm thanh nền giúp tập trung, dễ ngủ hoặc kiểm tra âm học",
+    "action": null
+  },
+  "frequency-sweep": {
+    "name": "Quét dải tần số âm thanh",
+    "description": "Phát âm trượt mượt từ tần số thấp lên cao để kiểm tra loa và thính giác",
+    "action": null
+  },
+  "binaural-beats": {
+    "name": "Sóng âm hai tai (Binaural Beats)",
+    "description": "Phát hai tần số chênh lệch nhẹ ở mỗi bên tai giúp thư giãn và tập trung (dùng tai nghe)",
+    "action": null
+  },
+  "dtmf-generator": {
+    "name": "Tạo âm bàn phím điện thoại (DTMF)",
+    "description": "Phát âm tín hiệu bấm phím điện thoại chuẩn DTMF cho dãy số bất kỳ",
+    "action": null
+  },
+  "metronome": {
+    "name": "Máy đếm nhịp (Metronome)",
+    "description": "Giữ nhịp chính xác có phách mạnh từ 30–260 BPM dành cho luyện nhạc",
+    "action": null
+  },
+  "video-rotate": {
+    "name": "Xoay / Lật Video",
+    "description": "Xoay thẳng lại video bị ngược chiều hoặc lật đối xứng gương",
+    "action": null
+  },
+  "video-speed": {
+    "name": "Đổi tốc độ Video",
+    "description": "Tua nhanh hoặc làm chậm chuyển động video (giữ nguyên tông âm thanh)",
+    "action": null
+  },
+  "video-converter": {
+    "name": "Chuyển đổi Video (WebM / MP4)",
+    "description": "Mã hóa lại video sang định dạng WebM hoặc MP4 ngay trên trình duyệt",
+    "action": null
+  },
+  "invoice-generator": {
+    "name": "Tạo hóa đơn",
+    "description": "Tạo hóa đơn chuyên nghiệp có danh mục hàng hóa, thuế, chiết khấu và xuất ra PDF",
+    "action": null
+  },
+  "receipt-generator": {
+    "name": "Tạo biên lai thu tiền",
+    "description": "Tạo biên nhận thanh toán rõ ràng và xuất tệp PDF sẵn sàng để in",
+    "action": null
+  },
+  "quote-generator": {
+    "name": "Tạo bảng báo giá",
+    "description": "Lập báo giá và dự toán chi phí chuyên nghiệp kèm thời hạn hiệu lực",
+    "action": null
+  },
+  "bill-generator": {
+    "name": "Tạo phiếu tính tiền nhanh",
+    "description": "Lập phiếu thanh toán đơn giản, gọn lẹ gửi cho khách hàng",
+    "action": null
+  },
+  "expense-report": {
+    "name": "Bảng kê chi phí hoàn ứng",
+    "description": "Liệt kê chi tiết các khoản chi tiêu để đề nghị thanh toán hoàn ứng",
+    "action": null
+  },
+  "packing-slip": {
+    "name": "Phiếu đóng gói hàng hóa",
+    "description": "Tạo phiếu kê danh mục hàng giao đi kèm kiện hàng (ẩn giá tiền)",
+    "action": null
+  },
+  "profit-margin": {
+    "name": "Tính biên lợi nhuận",
+    "description": "Tính tỷ suất lợi nhuận (margin), tỷ lệ chênh lệch (markup) và tiền lãi từ giá vốn, giá bán",
+    "action": null
+  },
+  "markup-calculator": {
+    "name": "Tính giá bán theo Markup",
+    "description": "Xác định giá bán ra dựa trên giá vốn và tỷ lệ cộng thêm (markup)",
+    "action": null
+  },
+  "break-even-calculator": {
+    "name": "Tính điểm hòa vốn",
+    "description": "Tính sản lượng và doanh thu tối thiểu cần đạt để bù đắp toàn bộ chi phí",
+    "action": null
+  },
+  "revenue-calculator": {
+    "name": "Dự phóng doanh thu",
+    "description": "Tính doanh thu hiện tại và dự báo tăng trưởng lũy kế theo từng tháng",
+    "action": null
+  },
+  "commission-calculator": {
+    "name": "Tính hoa hồng bán hàng",
+    "description": "Tính tiền thưởng hoa hồng doanh số và tổng thu nhập thực nhận",
+    "action": null
+  },
+  "salary-calculator": {
+    "name": "Quy đổi lương Giờ ↔ Năm",
+    "description": "Chuyển đổi qua lại giữa mức thu nhập theo giờ, tuần, tháng và năm",
+    "action": null
+  },
+  "roi-calculator": {
+    "name": "Tính tỷ suất hoàn vốn (ROI)",
+    "description": "Đo lường hiệu quả sinh lời trên vốn đầu tư kèm tỷ suất quy đổi theo năm",
+    "action": null
+  },
+  "roas-calculator": {
+    "name": "Tính hiệu quả quảng cáo (ROAS)",
+    "description": "Tính doanh thu mang về trên mỗi đồng chi phí quảng cáo bỏ ra",
+    "action": null
+  },
+  "conversion-rate": {
+    "name": "Tính tỷ lệ chuyển đổi",
+    "description": "Tính phần trăm khách hàng thực hiện hành động mục tiêu trên tổng lượt truy cập",
+    "action": null
+  },
+  "ctr-calculator": {
+    "name": "Tính tỷ lệ nhấp (CTR)",
+    "description": "Tính tỷ lệ nhấp chuột từ tổng số lượt hiển thị và số lượt click",
+    "action": null
+  },
+  "cpm-calculator": {
+    "name": "Tính chi phí mỗi 1.000 hiển thị (CPM)",
+    "description": "Tính chi phí quảng cáo cho mỗi 1.000 lượt hiển thị",
+    "action": null
+  },
+  "cpc-calculator": {
+    "name": "Tính chi phí mỗi lượt nhấp (CPC)",
+    "description": "Tính số tiền trung bình chi trả cho mỗi lượt nhấp vào quảng cáo",
+    "action": null
+  },
+  "invoice-hours": {
+    "name": "Lập hóa đơn từ bảng chấm công",
+    "description": "Quy đổi số giờ làm việc nhân đơn giá thành hóa đơn thanh toán chuyên nghiệp",
+    "action": null
+  },
+  "purchase-order": {
+    "name": "Tạo đơn đặt hàng (PO)",
+    "description": "Lập đơn đặt mua hàng hóa chuẩn chỉnh để gửi cho nhà cung cấp",
+    "action": null
+  },
+  "proforma-invoice": {
+    "name": "Tạo hóa đơn chiếu lệ (Proforma)",
+    "description": "Lập hóa đơn tạm tính dùng cho xác nhận đơn hàng và thủ tục hải quan",
+    "action": null
+  },
+  "credit-note": {
+    "name": "Tạo phiếu ghi có (Credit Note)",
+    "description": "Lập chứng từ giảm trừ công nợ khi hoàn tiền hoặc điều chỉnh sai sót hóa đơn",
+    "action": null
+  },
+  "freelance-rate-calculator": {
+    "name": "Tính đơn giá Freelance",
+    "description": "Xác định mức thù lao theo giờ và ngày dựa trên mục tiêu thu nhập, chi phí và thuế",
+    "action": null
+  },
+  "social-image-maker": {
+    "name": "Tạo ảnh đăng mạng xã hội",
+    "description": "Thiết kế nhanh ảnh bài đăng cho mọi nền tảng với hình ảnh, phông nền và tiêu đề nổi bật",
+    "action": "Tạo ảnh bài đăng"
+  },
+  "social-image-resizer": {
+    "name": "Chuẩn hóa kích thước ảnh MXH",
+    "description": "Căn chỉnh ảnh vừa khít khung hình các nền tảng mạng xã hội kèm vùng hiển thị an toàn",
+    "action": "Đổi cỡ ảnh MXH"
+  },
+  "instagram-post-image": {
+    "name": "Ảnh bài đăng Instagram (1080×1080)",
+    "description": "Tạo và căn chỉnh ảnh vuông chuẩn cho bài đăng Instagram",
+    "action": null
+  },
+  "instagram-story-image": {
+    "name": "Ảnh Instagram Story (1080×1920)",
+    "description": "Thiết kế ảnh Story và ảnh bìa Reels có căn vùng hiển thị an toàn",
+    "action": null
+  },
+  "x-post-image": {
+    "name": "Ảnh bài đăng X / Twitter (1600×900)",
+    "description": "Tạo ảnh hiển thị trọn vẹn trên bảng tin mà không bị cắt xén",
+    "action": null
+  },
+  "x-header-image": {
+    "name": "Ảnh bìa X / Twitter (1500×500)",
+    "description": "Căn chỉnh ảnh bìa trang cá nhân có vạch báo vị trí ảnh đại diện che khuất",
+    "action": null
+  },
+  "linkedin-post-image": {
+    "name": "Ảnh bài đăng LinkedIn (1200×627)",
+    "description": "Tạo ảnh hiển thị trên bảng tin và ảnh bìa bài viết LinkedIn",
+    "action": null
+  },
+  "linkedin-banner-image": {
+    "name": "Ảnh bìa LinkedIn (1584×396)",
+    "description": "Tạo ảnh bìa ngang chuẩn kích thước cho hồ sơ cá nhân LinkedIn",
+    "action": null
+  },
+  "youtube-thumbnail-image": {
+    "name": "Ảnh thu nhỏ YouTube (1280×720)",
+    "description": "Thiết kế thumbnail YouTube bắt mắt với chữ tiêu đề lớn, dễ đọc",
+    "action": null
+  },
+  "youtube-banner-image": {
+    "name": "Ảnh bìa kênh YouTube (2560×1440)",
+    "description": "Thiết kế ảnh bìa kênh kèm khung căn vùng an toàn cho TV, máy tính và điện thoại",
+    "action": null
+  },
+  "og-image-maker": {
+    "name": "Tạo ảnh Open Graph (1200×630)",
+    "description": "Thiết kế ảnh xem trước khi chia sẻ liên kết website và bài blog",
+    "action": null
+  },
+  "profile-picture-maker": {
+    "name": "Tạo ảnh đại diện (Avatar)",
+    "description": "Cắt tạo ảnh đại diện vuông hoặc tròn đẹp mắt từ bất kỳ bức ảnh nào",
+    "action": null
+  },
+  "social-character-counter": {
+    "name": "Đếm ký tự mạng xã hội",
+    "description": "Kiểm tra trực tiếp giới hạn ký tự cho X, Instagram, LinkedIn, TikTok, YouTube, SEO và SMS",
+    "action": null
+  },
+  "caption-formatter": {
+    "name": "Định dạng Caption mạng xã hội",
+    "description": "Giữ nguyên ngắt dòng chuẩn trên Instagram và sắp xếp hashtag gọn gàng",
+    "action": null
+  },
+  "line-break-formatter": {
+    "name": "Giữ dòng trống bài đăng",
+    "description": "Giữ nguyên các khoảng cách dòng trống không bị mất khi đăng lên Instagram và LinkedIn",
+    "action": null
+  },
+  "hashtag-formatter": {
+    "name": "Tạo & Định dạng Hashtag",
+    "description": "Chuyển cụm từ thành danh sách hashtag dạng #CamelCase gọn đẹp, không trùng lặp",
+    "action": null
+  },
+  "thread-splitter": {
+    "name": "Chia bài viết thành chuỗi Thread",
+    "description": "Tách văn bản dài thành chuỗi bài đăng đánh số thứ tự cho X, Threads, Bluesky hoặc Mastodon",
+    "action": null
+  }
+}
