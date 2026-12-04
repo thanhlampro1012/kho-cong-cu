@@ -1,0 +1,19 @@
+{
+  "name": "khocongcu — 540+ Công cụ trực tuyến miễn phí",
+  "short_name": "khocongcu",
+  "description": "Bộ 540+ công cụ trực tuyến tiếng Việt xử lý hình ảnh, PDF, dữ liệu, lập trình ngay trên trình duyệt — không tải tệp lên máy chủ.",
+  "start_url": "/kho-cong-cu/",
+  "scope": "/kho-cong-cu/",
+  "display": "standalone",
+  "background_color": "#f4f0e8",
+  "theme_color": "#f4f0e8",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/kho-cong-cu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
